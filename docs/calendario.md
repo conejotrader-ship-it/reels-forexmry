@@ -124,14 +124,14 @@ Errores épicos:
 4. Deutsche Bank, 2015: un empleado junior envió ≈ US$ 6.000 M por error a un fondo.
 5. El tuit falso de AP, 23 abr 2013 ("explosiones en la Casa Blanca"): ≈ US$ 136.000 M borrados en minutos por algoritmos que leen noticias.
 Personajes increíbles:
-6. Navinder Sarao: operaba desde la casa de sus padres en Hounslow y fue acusado por el flash crash de 2010.
-7. Hetty Green, la "bruja de Wall Street": una de las mujeres más ricas de su época que vivía como pobre.
+6. (HECHO 29 nov, v321, escena 391, 30 nov 3:00) Navinder Sarao: operaba desde la casa de sus padres en Hounslow y fue acusado por el flash crash de 2010.
+7. (HECHO 29 nov, v315, escena 385, 29 nov 6:00) Hetty Green, la "bruja de Wall Street": una de las mujeres más ricas de su época que vivía como pobre.
 8. Takashi Kotegawa (BNF): el joven japonés que ganó una fortuna operando desde su cuarto (y el día del error de Mizuho).
 9. James Howells: tiró a la basura un disco duro con ≈ 8.000 bitcoins y pasó años pidiendo excavar el vertedero.
 10. Laszlo Hanyecz, 22 may 2010: pagó 10.000 bitcoins por 2 pizzas (Bitcoin Pizza Day).
 11. Bernie Madoff: el expresidente del Nasdaq detrás del mayor fraude piramidal conocido.
 Indicadores raros:
-12. El indicador del Super Bowl: ¿el ganador "predice" la bolsa? (correlación vs causalidad).
+12. (HECHO 29 nov, v319, escena 389, 29 nov 20:00) El indicador del Super Bowl: ¿el ganador "predice" la bolsa? (correlación vs causalidad).
 13. El índice Big Mac de The Economist: una hamburguesa para saber si una moneda está cara.
 14. El índice del lápiz labial y el de la ropa interior masculina (Greenspan): cómo se lee la economía en lo cotidiano.
 15. El "efecto Anne Hathaway": ¿los algoritmos confunden a la actriz con Berkshire Hathaway? (teoría; presentarla con matiz).
@@ -139,20 +139,20 @@ Indicadores raros:
 Robots y EA (fáciles de entender):
 17. Un gato le ganó a gestores profesionales (Orlando, The Observer, 2012): suerte vs habilidad en un backtest.
 18. La carrera por milisegundos: un cable de fibra casi recto Chicago–Nueva York (Spread Networks) y luego torres de microondas.
-19. El EA "que nunca pierde": la martingala contada con una moneda y una simulación ilustrativa (hasta el día que lo pierde todo).
+19. (HECHO 29 nov, v317, escena 387, 29 nov 13:00) El EA "que nunca pierde": la martingala contada con una moneda y una simulación ilustrativa (hasta el día que lo pierde todo).
 20. ¿Dónde empieza el día del forex? El mercado abre primero en Wellington y Sídney (y qué ve tu robot el domingo).
 21. ¿De dónde salieron los Expert Advisors? MetaTrader 4 y MQL4 (≈ 2005) y cómo cambiaron el trading minorista.
 Oro curioso:
 22. La bóveda de oro de la Fed de Nueva York: ≈ 25 m bajo la calle y protectores de magnesio en los zapatos de los guardias.
 23. ¿Cuánto oro tiene tu celular? y por qué una tonelada de celulares puede tener más oro que una de mineral.
-24. El lingote de oro más grande del mundo (≈ 250 kg, Toi, Japón), que se puede tocar.
+24. (HECHO 29 nov, v318, escena 388, 29 nov 16:30) El lingote de oro más grande del mundo (≈ 250 kg, Toi, Japón), que se puede tocar.
 25. El "barco del oro" SS Central America (1857): su hundimiento ayudó a desatar el pánico de 1857.
 26. Fort Knox: ¿cuándo fue la última vez que alguien entró a ver el oro?
 Mercados extraños:
 27. Volkswagen, oct. 2008: por unas horas, la empresa más valiosa del mundo (short squeeze).
 28. Los "bonos Bowie" (1997): un músico vendió bonos respaldados por sus canciones.
-29. El mito de Rothschild y Waterloo: ¿se hizo rico con palomas mensajeras? (mito desmentido).
-30. 1914: la bolsa de Nueva York cerró más de 4 meses por la Primera Guerra Mundial.
+29. (HECHO 29 nov, v320, escena 390, 29 nov 23:30) El mito de Rothschild y Waterloo: ¿se hizo rico con palomas mensajeras? (mito desmentido).
+30. (HECHO 29 nov, v316, escena 386, 29 nov 9:30) 1914: la bolsa de Nueva York cerró más de 4 meses por la Primera Guerra Mundial.
 
 ## NUEVA LISTA DE TEMAS (oro y trading) — reemplaza el "Plan de 21 reels" (decisión de Cristian, 18 oct 2026)
 Motivo: guarda mejor relación con el Robot De Oro Mr. Y 10.0 Securus Apex. Horarios Bogotá: 6:00, 9:30, 13:00, 16:30, 20:00, 23:30 y 3:00. Se produce en el orden de la lista (verificar cada cifra con fuentes antes de producir; los ganchos son orientativos).
@@ -676,3 +676,13 @@ Voz ElevenLabs Juan Esteban; escenas usadas hasta la 377.
 - 28 nov 23:30 Bonos de Bowie, 1997 (v313_vhs_bonos_bowie_1997, escena 383, carátula `antes_despues`)
 - 29 nov 3:00 Fort Knox, 1974 (v314_ajedrez_fort_knox_1974, escena 384, carátula `objeto`)
 Voz ElevenLabs Juan Esteban; escenas usadas hasta la 384.
+
+## 29 nov (escenas 385–391, estilos 36, 37, 38, 39, 47, 48, 49 de uso 6.º)
+- 29 nov 6:00 Hetty Green, la «bruja de Wall Street» (v315_deco_hetty_green, escena 385, carátula `cifra`)
+- 29 nov 9:30 Bolsa de Nueva York cerrada en 1914 (v316_teletipo_nyse_cerrada_1914, escena 386, carátula `sello` CERRADA)
+- 29 nov 13:00 Martingala (v317_crt_martingala, escena 387, carátula `grafico`)
+- 29 nov 16:30 Lingote de oro de Toi, 250 kg (v318_holo_lingote_toi, escena 388, carátula `objeto`)
+- 29 nov 20:00 Indicador del Super Bowl (v319_calor_super_bowl, escena 389, carátula `pregunta`)
+- 29 nov 23:30 Mito Rothschild y Waterloo (v320_burbujas_rothschild_waterloo, escena 390, carátula `sello` MITO; tratar con cuidado el origen antisemita del mito)
+- 30 nov 3:00 Sarao y el flash crash (v321_camara_sarao_flash_crash, escena 391, carátula `interfaz`)
+Voz ElevenLabs Juan Esteban; escenas usadas hasta la 391. Pendientes de la LISTA VIRAL: 1, 2 (hecho), 4, 8–11, 13–18, 20–23, 25–28 (verificar cuáles siguen libres).
