@@ -685,4 +685,14 @@ Voz ElevenLabs Juan Esteban; escenas usadas hasta la 384.
 - 29 nov 20:00 Indicador del Super Bowl (v319_calor_super_bowl, escena 389, carátula `pregunta`)
 - 29 nov 23:30 Mito Rothschild y Waterloo (v320_burbujas_rothschild_waterloo, escena 390, carátula `sello` MITO; tratar con cuidado el origen antisemita del mito)
 - 30 nov 3:00 Sarao y el flash crash (v321_camara_sarao_flash_crash, escena 391, carátula `interfaz`)
-Voz ElevenLabs Juan Esteban; escenas usadas hasta la 391. Pendientes de la LISTA VIRAL: 1, 2 (hecho), 4, 8–11, 13–18, 20–23, 25–28 (verificar cuáles siguen libres).
+Voz ElevenLabs Juan Esteban; escenas usadas hasta la 391. Pendientes de la LISTA VIRAL: 1, 2 (hecho), 4, 8–11, 13–18, 20–23, 25–28 (verificar cuáles siguen libres). **Actualización 30 nov: con las producciones del 1 dic la lista original queda COMPLETA** (8, 11, 14, 15, 20, 21, 23 hechos; los demás ya estaban hechos); desde el 2 dic hay que inventar temas nuevos del mismo tipo (historias reales, errores épicos, personajes, curiosidades de oro, mercados y robots/EA, mitos).
+
+## 1 dic (escenas 392–398, estilos 32, 35, 21, 33, 28, 22, 23)
+- 1 dic 6:00 Kotegawa (BNF) y el error de Mizuho (v322_pixel8_kotegawa_bnf, escena 392, carátula `antes_despues`; LISTA VIRAL n.º 8)
+- 1 dic 9:30 Índice del lápiz labial y ropa interior de Greenspan (v323_acuarela_lapiz_labial, escena 393, carátula `pregunta`; n.º 14)
+- 1 dic 13:00 MetaTrader 4 nació en 2005 (v324_timeline_metatrader4_2005, escena 394, carátula `robot`; n.º 21)
+- 1 dic 16:30 36 mg de oro en tu celular (v325_iso_oro_celular, escena 395, carátula `objeto`; n.º 23)
+- 1 dic 20:00 Madoff, el expresidente del Nasdaq (v326_expediente_madoff, escena 396, carátula `sello` FRAUDE; n.º 11; tono claro)
+- 1 dic 23:30 Efecto Anne Hathaway (v327_noticiero_efecto_hathaway, escena 397, carátula `interfaz`; n.º 15)
+- 2 dic 3:00 ¿Dónde empieza el día del forex? (v328_mapa_dia_forex, escena 398, carátula `cifra`; n.º 20)
+Voz ElevenLabs Juan Esteban (el cierre «Sígueme… trust gold eme erre ye punto com» y «Robot Trust Gold, Míster Y. Link en bio.» se generó una sola vez y se reutilizó en los 7: `/home/claude/work/voz_common`). Escenas usadas hasta la 398; siguiente 399.
