@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block;width:1080px;height:1920px}
+</style></head><body><canvas id="c"></canvas><script src="common.js"></script><script>
+// Estilo 4 (6.º uso) — pizarra verde con tiza blanca, naranja, celeste y lila — tema: HaberOroMar (60 s).
+const SPEC={"name": "HaberOroMar", "hook": "UN NOBEL INTENTÓ SACAR ORO DEL MAR PARA PAGAR UNA GUERRA", "dur": 60, "cta": 56, "bpm": 104, "mus": "soft", "prog": [[38, "m"], [41, "M"], [43, "M"], [36, "m"]], "ev": [[0.3, "rise", 2.4], [3.0, "down"], [3.6, "hit"], [6.2, "wipe"], [8.0, "ding"], [13.4, "wipe"], [15.2, "ding"], [20.4, "wipe"], [22.2, "ding"], [28.2, "wipe"], [30.0, "ding"], [35.0, "wipe"], [36.8, "ding"], [43.4, "wipe"], [45.2, "ding"], [51.0, "ding"], [52.2, "ding"], [53.4, "ding"], [54.6, "ding"], [56.2, "cta"]], "subs": [[0.2, 6.0, "Un premio Nobel intentó sacar oro del mar para pagar una guerra.", "Un premio Nobel intentó sacar oro del mar para pagar una guerra."], [6.4, 13.4, "Fritz Haber, químico alemán, quería ayudar a pagar las deudas de la Primera Guerra Mundial.", "Fritz Haber, químico alemán, quería ayudar a pagar las deudas de la Primera Guerra Mundial."], [13.6, 20.4, "Calculó ≈ 65 miligramos de oro por cada tonelada de agua de mar.", "Calculó unos sesenta y cinco miligramos de oro por cada tonelada de agua de mar."], [20.6, 28.2, "Pero había un error: sus cuentas exageraban unas mil veces.", "Pero había un error: sus cuentas exageraban unas mil veces."], [28.4, 35.0, "Sacar el oro costaba más energía de la que valía, y el plan fracasó.", "Sacar el oro costaba más energía de la que valía, y el plan fracasó."], [35.2, 43.4, "Fuentes: Gizmodo, TIME y Dunikowska y Turko. Cifras aproximadas. Contenido educativo.", "Fuentes: Gizmodo, TIME y Dunikowska y Turko. Cifras aproximadas. Contenido educativo."], [43.6, 49.6, "Para tu robot: no confíes en una cuenta sin probarla con datos reales.", "Para tu robot: no confíes en una cuenta sin probarla con datos reales."], [49.8, 55.9, "Sígueme @forexmry, activa las notificaciones, únete al grupo de Telegram y visita www.trustgoldmry.com", "Sígueme, activa las notificaciones, únete a Telegram y visita trust gold eme erre ye punto com."], [56.2, 59.8, "Robot Trust Gold Mr. Y. Link en bio.", "Robot Trust Gold, Míster Y. Link en bio."]]};
+const STY={"subFont": "800 42px Inter", "ctaFontS": "800 50px Inter", "ctaFontL": "900 104px Inter", "subBg": "rgba(28,12,8,.96)", "subStroke": "#ff5edc", "subFill": "#fff", "ctaBg": "#24120c", "ctaSub": "#f4e2ea", "ctaGlow": "#ff5edc", "ctaAccent": "#ff5edc", "ctaBtnText": "#24120c"};
+const DK=STY.ctaBg,ACC=STY.ctaAccent,FAM='Inter';
+window.FONTS=['900 40px Inter','800 40px Inter'];
+</script><script src="kit2.js"></script><script src="kit3.js"></script><script>
+const C=["#ff5edc", "#ffee8f", "#c6ffcb", "#f4e2ea"];
+let PRE=t=>{},POST=t=>{};
+Object.assign(ST,{txt:"#f4e2ea",mu:"#b7c7bd",acc:"#ff5edc",pn:"#301a10",c:C});
+ST.lt="#f4e2ea";
+ST.bg=t=>{const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,'#351b14');g.addColorStop(1,'#24120c');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  const r=rng(7);ctx.save();ctx.globalAlpha=.07;ctx.fillStyle='#fff';for(let i=0;i<46;i++){ctx.beginPath();ctx.ellipse(r()*W,r()*H,60+r()*170,10+r()*26,r()*0,7,0);ctx.fill()}ctx.restore();
+  ctx.fillStyle='#6b2360';ctx.fillRect(0,0,W,26);ctx.fillRect(0,H-26,W,26);ctx.fillRect(13,26,0,H);ctx.fillRect(W-0,26,13,H);
+  ctx.save();ctx.strokeStyle='rgba(255,255,255,.28)';ctx.lineWidth=3;ctx.setLineDash([18,14]);ctx.strokeRect(50,50,W-100,H-100);ctx.restore();
+  ctx.fillStyle='#e9d0dc';ctx.fillRect(120,H-140,14,133);ctx.fillStyle='#ff45dd';ctx.fillRect(280,H-72,14,90)};
+ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(28,12,8,.82)';RR(x,y,w,h,16);ctx.fill();ctx.setLineDash([22,10]);ctx.lineWidth=5;ctx.strokeStyle=col;RR(x,y,w,h,16);ctx.stroke();ctx.restore()};
+function fz(txt,sz,maxW){ctx.save();ctx.font=`900 ${sz}px Inter`;const w=ctx.measureText(fx(txt)).width;ctx.restore();return w>maxW?Math.floor(sz*maxW/w):sz}
+function hd(t,t0,s,col){Lb(s,540,175,fz(s,52,960),col,eout(prog(t,t0,t0+.5)))}
+function cds(t,a,cards,y0=720){cards.forEach((s,i)=>card(t,a+2.8+i*1.4,y0+i*180,i<2?150:120,C[i%3],s,null,fz(s,40,850)))}
+function std(t,al,a,h,hc,big,bsz,bc,sub,ssz,cards,src){ctx.save();ctx.globalAlpha=al;hd(t,a+.1,h,hc);bigNum(t,a+.6,540,470,big,fz(big,bsz,900),bc);Lb(sub,540,620,fz(sub,ssz,980),ST.lt||ST.txt,eout(prog(t,a+1.6,a+2.2)));cds(t,a,cards);if(src)Lb(src,540,1290,28,ST.mu,eout(prog(t,a+6.0,a+6.6)));ctx.restore()}
+function h0(t,al){ctx.save();ctx.globalAlpha=al;Lb(H0.l,540,380,fz(H0.l,38,960),C[1],eout(prog(t,.2,.8)));bigNum(t,.6,540,640,H0.b,fz(H0.b,H0.s,900),C[0]);Lb(H0.u,540,860,fz(H0.u,40,960),C[2],eout(prog(t,1.6,2.2)));card(t,3.0,990,130,C[1],H0.c[0],null,fz(H0.c[0],40,850));card(t,4.2,1140,120,C[2],H0.c[1],null,fz(H0.c[1],40,850));ctx.restore()}
+const H0={"l": "ORO CURIOSO · ALEMANIA 1920", "b": "ORO DEL MAR", "s": 150, "u": "EL PLAN DE FRITZ HABER", "c": ["Químico alemán y premio Nobel", "Para pagar las deudas de la guerra"]};
+function b1(t,al){std(t,al,6.4,"EL GENIO",C[1],"FRITZ HABER",127,C[0],"químico alemán y premio Nobel",32,["Famoso por su trabajo en química", "Alemania salió endeudada de la guerra", "Buscó una solución poco común"],"fuente: TIME; Gizmodo")}
+function b2(t,al){std(t,al,13.6,"LA IDEA",C[2],"ORO DEL MAR",127,C[1],"para pagar las reparaciones de guerra",32,["Tras la Primera Guerra Mundial", "Sería una fuente «gratis» de dinero", "Había oro disuelto en el océano"],"fuente: Gizmodo; TIME")}
+function b3(t,al){std(t,al,20.6,"LA CUENTA",C[0],"≈ 65 MG",200,C[2],"de oro por tonelada de agua de mar",32,["Su estimación inicial", "Expediciones de medición desde 1925", "Cifras de la época, aproximadas"],"fuente: Gizmodo")}
+function b4(t,al){std(t,al,28.4,"EL ERROR",C[1],"× 1.000",200,C[0],"exageró unas mil veces",32,["Encontró un error en sus cálculos", "La cantidad real era mucho menor", "El oro está, pero muy disuelto"],"fuente: Gizmodo")}
+function b5(t,al){std(t,al,35.2,"EL FINAL",C[2],"FRACASÓ",200,C[1],"sacarlo costaba más de lo que valía",32,["La energía costaba más que el oro", "Haber lo tomó muy a pecho", "Proyecto de ≈ 1920 a 1926"],"fuente: Gizmodo; TIME; Dunikowska y Turko")}
+function b6(t,a){endBlock(t,a,43.6,"Una cuenta bonita puede fallar por mil veces","Prueba tu robot con datos reales, no con suposiciones",C[0],C[1])}
+function cover(){ST.bg(3);PRE(0);ctx.fillStyle="rgba(28,12,8,.84)";ctx.fillRect(30,230,1020,850);Lb("ORO CURIOSO · 1920",540,300,fz("ORO CURIOSO · 1920",56,940),C[0],1);Lb("ORO DEL MAR",540,610,fz("ORO DEL MAR",330,960),C[2],1);Lb("UN NOBEL LO INTENTÓ",540,830,fz("UN NOBEL LO INTENTÓ",66,960),C[1],1);Lb("Fritz Haber · reparaciones de guerra",540,960,fz("Fritz Haber · reparaciones de guerra",34,960),"#b7c7bd",1);coverBtn("VER QUÉ PASÓ →",C[0],"#24120c");POST(0)}
+function draw(t){PRE(t);drawBlocks(t,[[0,6.0,h0],[6.4,13.4,b1],[13.6,20.4,b2],[20.6,28.2,b3],[28.4,35.0,b4],[35.2,43.4,b5],[43.6,49.6,b6]]);POST(t)}
+</script></body></html>
