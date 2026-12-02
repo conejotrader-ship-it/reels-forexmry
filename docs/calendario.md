@@ -696,3 +696,13 @@ Voz ElevenLabs Juan Esteban; escenas usadas hasta la 391. Pendientes de la LISTA
 - 1 dic 23:30 Efecto Anne Hathaway (v327_noticiero_efecto_hathaway, escena 397, carátula `interfaz`; n.º 15)
 - 2 dic 3:00 ¿Dónde empieza el día del forex? (v328_mapa_dia_forex, escena 398, carátula `cifra`; n.º 20)
 Voz ElevenLabs Juan Esteban (el cierre «Sígueme… trust gold eme erre ye punto com» y «Robot Trust Gold, Míster Y. Link en bio.» se generó una sola vez y se reutilizó en los 7: `/home/claude/work/voz_common`). Escenas usadas hasta la 398; siguiente 399.
+
+## 2 dic (escenas 399–405, estilos 7, 4, 6, 2, 5, 1, 3 de uso 7.º; lista viral agotada: temas nuevos)
+- 2 dic 6:00 La Ballena de Londres y el Excel (v329_dash_ballena_londres_excel, escena 399, carátula `interfaz`; ERROR ÉPICO; tono claro)
+- 2 dic 9:30 Fritz Haber y el oro del mar (v330_pizarra_haber_oro_del_mar, escena 400, carátula `objeto`; ORO CURIOSO)
+- 2 dic 13:00 Kerviel y Société Générale (v331_comic_kerviel_societe_generale, escena 401, carátula `cifra`; PERSONAJES; tono claro)
+- 2 dic 16:30 Futuros de cebolla prohibidos, 1958 (v332_info_futuros_cebolla_1958, escena 402, carátula `antes_despues`; MERCADOS RAROS; tono claro)
+- 2 dic 20:00 Libro de moscas de Amazon, dos robots, US$ 23,7 M (v333_mt5_libro_moscas_23m, escena 403, carátula `vs`; ROBOTS Y EA)
+- 2 dic 23:30 Sol y bolsa, Hirshleifer y Shumway 2003 (v334_velas_sol_y_bolsa, escena 404, carátula `pregunta`; INDICADORES RAROS)
+- 3 dic 3:00 Mansa Musa en El Cairo, 1324, con dudas (v335_neon_mansa_musa_1324, escena 405, carátula `sello` ¿MITO?; HISTORIA)
+Voz ElevenLabs Juan Esteban (cierres s7 y s8 reutilizados desde `/home/claude/work/voz_common`). Escenas usadas hasta la 405; siguiente 406. Lista viral original agotada: seguir con temas nuevos verificados.
