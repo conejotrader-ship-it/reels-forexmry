@@ -706,3 +706,13 @@ Voz ElevenLabs Juan Esteban (el cierre «Sígueme… trust gold eme erre ye punt
 - 2 dic 23:30 Sol y bolsa, Hirshleifer y Shumway 2003 (v334_velas_sol_y_bolsa, escena 404, carátula `pregunta`; INDICADORES RAROS)
 - 3 dic 3:00 Mansa Musa en El Cairo, 1324, con dudas (v335_neon_mansa_musa_1324, escena 405, carátula `sello` ¿MITO?; HISTORIA)
 Voz ElevenLabs Juan Esteban (cierres s7 y s8 reutilizados desde `/home/claude/work/voz_common`). Escenas usadas hasta la 405; siguiente 406. Lista viral original agotada: seguir con temas nuevos verificados.
+
+## 3 dic (escenas 406–412, estilos 17, 11, 50, 20, 8, 10, 9; temas nuevos)
+- 3 dic 6:00 Facebook y el atasco de Nasdaq, 2012 (v336_papercut_facebook_ipo_2012, escena 406, carátula `interfaz`; ERROR ÉPICO)
+- 3 dic 9:30 Regla Eddie Murphy y el jugo de naranja (v337_ambar_regla_eddie_murphy, escena 407, carátula `sello`; MERCADOS RAROS)
+- 3 dic 13:00 Oro de estrellas de neutrones, 2017 (v338_pizarrab_oro_estrellas_neutrones, escena 408, carátula `objeto`; ORO CURIOSO; tono claro)
+- 3 dic 16:30 Quant Quake, agosto 2007 (v339_pixel_quant_quake_2007, escena 409, carátula `grafico`; ROBOTS Y EA)
+- 3 dic 20:00 Ponzi y los cupones postales, 1920 (v340_suelo_ponzi_1920, escena 410, carátula `cifra`; PERSONAJES)
+- 3 dic 23:30 La muerte de las acciones, 1979 (v341_barras_muerte_de_las_acciones_1979, escena 411, carátula `pregunta`; INDICADORES RAROS)
+- 4 dic 3:00 Dōjima, arroz y futuros en Osaka (v342_billete_dojima_arroz_osaka, escena 412, carátula `antes_despues`; HISTORIA; tono claro)
+Voz ElevenLabs Juan Esteban (cierres s7 y s8 en `/home/claude/work/voz_common`). Escenas usadas hasta la 412; siguiente 413.
