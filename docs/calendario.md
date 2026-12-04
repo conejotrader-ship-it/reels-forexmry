@@ -716,3 +716,13 @@ Voz ElevenLabs Juan Esteban (cierres s7 y s8 reutilizados desde `/home/claude/wo
 - 3 dic 23:30 La muerte de las acciones, 1979 (v341_barras_muerte_de_las_acciones_1979, escena 411, carátula `pregunta`; INDICADORES RAROS)
 - 4 dic 3:00 Dōjima, arroz y futuros en Osaka (v342_billete_dojima_arroz_osaka, escena 412, carátula `antes_despues`; HISTORIA; tono claro)
 Voz ElevenLabs Juan Esteban (cierres s7 y s8 en `/home/claude/work/voz_common`). Escenas usadas hasta la 412; siguiente 413.
+
+## 4 dic (escenas 413–419, estilos 19, 14, 13, 12, 15, 16, 18 de uso 7.º; temas nuevos)
+- 4 dic 6:00 Reinhart y Rogoff: el error de Excel de 2013 (v343_cuaderno_reinhart_rogoff_excel, escena 413, carátula `interfaz`; ERROR ÉPICO; tono claro)
+- 4 dic 9:30 Hevesy y las medallas Nobel disueltas en ácido, 1940 (v344_lingotes_hevesy_medallas_nobel, escena 414, carátula `objeto`; ORO CURIOSO)
+- 4 dic 13:00 El Pentágono y su mercado de apuestas, 2003 (v345_suizo_pentagono_pam_2003, escena 415, carátula `sello` CANCELADO; MERCADOS RAROS; tono claro)
+- 4 dic 16:30 United Airlines y la noticia vieja, 2008 (v346_periodico_united_airlines_2008, escena 416, carátula `grafico`; ROBOTS Y EA; tono claro)
+- 4 dic 20:00 Niederhoffer, el campeón de squash que quebró dos veces (v347_sumie_niederhoffer_quebro_dos_veces, escena 417, carátula `cifra`; PERSONAJES; tono claro)
+- 4 dic 23:30 Índice de los rascacielos, Lawrence 1999 (v348_blueprint_indice_rascacielos_1999, escena 418, carátula `vs`; INDICADORES RAROS)
+- 5 dic 3:00 Isaac Le Maire y el primer corto, VOC 1609 (v349_libro_voc_le_maire_primer_corto, escena 419, carátula `pregunta`; HISTORIA)
+Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta la 419; siguiente 420. Generador: `styles/gen_pages_4dic.py` + `styles/content_4dic.py`.
