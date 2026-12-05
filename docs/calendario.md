@@ -726,3 +726,13 @@ Voz ElevenLabs Juan Esteban (cierres s7 y s8 en `/home/claude/work/voz_common`).
 - 4 dic 23:30 Índice de los rascacielos, Lawrence 1999 (v348_blueprint_indice_rascacielos_1999, escena 418, carátula `vs`; INDICADORES RAROS)
 - 5 dic 3:00 Isaac Le Maire y el primer corto, VOC 1609 (v349_libro_voc_le_maire_primer_corto, escena 419, carátula `pregunta`; HISTORIA)
 Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta la 419; siguiente 420. Generador: `styles/gen_pages_4dic.py` + `styles/content_4dic.py`.
+
+## 5 dic (escenas 420–426, estilos 24, 25, 26, 27, 29, 35, 33 de uso 6.º; temas nuevos)
+- 5 dic 6:00 Everbright Securities y el error de software, 2013 (v350_split_everbright_error_2013, escena 420, carátula `interfaz`; ERROR ÉPICO)
+- 5 dic 9:30 La pepita Welcome Stranger, 1869 (v351_documental_welcome_stranger_1869, escena 421, carátula `objeto`; ORO CURIOSO)
+- 5 dic 13:00 Futuros de películas vetados, 2010 (v352_monitores_futuros_peliculas_2010, escena 422, carátula `sello` VETADOS; MERCADOS RAROS)
+- 5 dic 16:30 Apertura caótica de ETF, 24 ago 2015 (v353_reloj_etf_24_agosto_2015, escena 423, carátula `grafico`; ROBOTS Y EA)
+- 5 dic 20:00 Joseph Jett y las ganancias falsas, 1994 (v354_radar_jett_ganancias_falsas, escena 424, carátula `cifra`; PERSONAJES)
+- 5 dic 23:30 Índice del dobladillo (v355_acuarela_indice_dobladillo, escena 425, carátula `pregunta`; INDICADORES RAROS; tono claro)
+- 6 dic 3:00 Buttonwood: 24 corredores, 1792 (v356_iso_buttonwood_1792, escena 426, carátula `antes_despues`; HISTORIA)
+Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta la 426; siguiente 427. Generador: `styles/gen_pages_5dic.py` + `styles/content_5dic.py`.
