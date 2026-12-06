@@ -736,3 +736,13 @@ Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta 
 - 5 dic 23:30 Índice del dobladillo (v355_acuarela_indice_dobladillo, escena 425, carátula `pregunta`; INDICADORES RAROS; tono claro)
 - 6 dic 3:00 Buttonwood: 24 corredores, 1792 (v356_iso_buttonwood_1792, escena 426, carátula `antes_despues`; HISTORIA)
 Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta la 426; siguiente 427. Generador: `styles/gen_pages_5dic.py` + `styles/content_5dic.py`.
+
+## 6 dic (escenas 427–433, estilos 28, 36, 30, 40, 37, 34, 32 de uso 7.º; temas nuevos)
+- 6 dic 6:00 Barclays y las filas ocultas de Excel, 2008 (v357_expediente_barclays_lehman_excel_2008, escena 427, carátula `interfaz`; ERROR ÉPICO)
+- 6 dic 9:30 Medalla de oro olímpica con solo 6 g de oro (v358_deco_medalla_oro_olimpica_6g, escena 428, carátula `objeto`; ORO CURIOSO)
+- 6 dic 13:00 Bonos de pandemia del Banco Mundial, 2017 (v359_velocimetro_bonos_pandemia_2017, escena 429, carátula `grafico`; MERCADOS RAROS)
+- 6 dic 16:30 Two Sigma y los modelos alterados, SEC (v360_glitch_two_sigma_modelos_sec, escena 430, carátula `cifra`; ROBOTS Y EA)
+- 6 dic 20:00 Ivar Kreuger, rey de los fósforos, 1932 (v361_teletipo_kreuger_rey_de_los_fosforos, escena 431, carátula `sello`; PERSONAJES)
+- 6 dic 23:30 Vende en mayo y vete (v362_lowpoly_vende_en_mayo, escena 432, carátula `pregunta`; INDICADORES RAROS)
+- 7 dic 3:00 Fraude de la bolsa de Londres, 1814 (v363_pixel8_fraude_londres_1814, escena 433, carátula `antes_despues`; HISTORIA)
+Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta la 433; siguiente 434. Generador: `styles/gen_pages_6dic.py` + `styles/content_6dic.py`.
