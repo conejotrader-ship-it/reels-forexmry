@@ -746,3 +746,13 @@ Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta 
 - 6 dic 23:30 Vende en mayo y vete (v362_lowpoly_vende_en_mayo, escena 432, carátula `pregunta`; INDICADORES RAROS)
 - 7 dic 3:00 Fraude de la bolsa de Londres, 1814 (v363_pixel8_fraude_londres_1814, escena 433, carátula `antes_despues`; HISTORIA)
 Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta la 433; siguiente 434. Generador: `styles/gen_pages_6dic.py` + `styles/content_6dic.py`.
+
+## 7 dic (escenas 434–440, estilos 42, 41, 44, 31, 43, 46, 45; temas nuevos)
+- 7 dic 6:00 Citigroup y la orden de US$ 444.000 M, 2022 (v364, escena 434, carátula `interfaz`; ERROR ÉPICO; tono claro)
+- 7 dic 9:30 El inodoro de oro robado en Blenheim, 2019 (v365, escena 435, carátula `objeto`; ORO CURIOSO)
+- 7 dic 13:00 Impago de los futuros de papa de Maine, 1976 (v366, escena 436, carátula `sello` IMPAGO; MERCADOS RAROS; tono claro)
+- 7 dic 16:30 BATS hunde su propia salida a bolsa, 2012 (v367, escena 437, carátula `grafico`; ROBOTS Y EA)
+- 7 dic 20:00 Tino De Angelis y el aceite de ensalada, 1963 (v368, escena 438, carátula `cifra`; PERSONAJES)
+- 7 dic 23:30 La bolsa y las fases de la luna (v369, escena 439, carátula `pregunta`; INDICADORES RAROS)
+- 8 dic 3:00 John Law y la burbuja del Misisipi, 1720 (v370, escena 440, carátula `antes_despues`; HISTORIA; tono claro)
+Voz ElevenLabs Juan Esteban. Truco que ahorra llamadas: una generación por reel con «[long pause]» entre frases y corte con los tiempos por palabra que devuelve `creative_get_flow_run_status`. En temas de fondo claro, oscurecer los colores de acento (ver `gen_pages_7dic.py`). Escenas usadas hasta la 440; siguiente 441. Generador: `styles/gen_pages_7dic.py` + `styles/content_7dic.py`.
