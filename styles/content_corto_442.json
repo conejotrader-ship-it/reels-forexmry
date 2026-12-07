@@ -1,0 +1,12 @@
+{"name":"FedOro","page":"v372_corto_fed_oro_dic2026","bpm":110,"prog":[[40,"m"],[43,"M"],[45,"m"],[38,"M"]],
+"hook":["EL MIÉRCOLES","PUEDE SACUDIR","TU ORO"],
+"blocks":[{"h":"DECIDE LA RESERVA FEDERAL","big":"+0,25","sub":"puntos: la subida que espera el mercado","cards":["Miércoles 9 · 2:00 p. m. (Colombia)","Hoy: 3,75 % – 4,00 %","Esperado: 4,00 % – 4,25 %"]},
+{"h":"¿Y EL ORO?","big":"0 %","sub":"de interés paga el oro","cards":["Con tasas altas suele perder atractivo","Pero lo esperado ya puede estar en el precio","La sorpresa es lo que más mueve"]},
+{"h":"LO QUE HAY QUE MIRAR","big":"2027","sub":"las proyecciones de la Fed","cards":["Miércoles 2:30 p. m.: habla Warsh","Jueves 8:30 a. m.: sale la inflación","Fuentes: The Star; Trading Economics"]}],
+"lesson":["REDUCE","EL RIESGO"],
+"subs":[["El miércoles tu oro puede sacudirse.","El miércoles, tu oro puede sacudirse."],
+["La Fed decide las tasas. El mercado da casi por segura una subida de 0,25 puntos.","La Reserva Federal decide las tasas. El mercado da casi por segura una subida de un cuarto de punto."],
+["El oro no paga intereses. Pero si la subida ya se esperaba, puede reaccionar distinto.","El oro no paga intereses. Pero si la subida ya se esperaba, puede reaccionar distinto."],
+["Mira el tono sobre 2027 y la inflación del jueves.","Mira el tono sobre dos mil veintisiete, y la inflación del jueves."],
+["Para tu robot: reduce el riesgo.","Para tu robot: reduce el riesgo."],
+["Robot Trust Gold Mr. Y. Link en bio.","Robot Trust Gold, Míster Y. Link en bio."]]}

@@ -57,7 +57,7 @@ with sync_playwright() as p:
             v = v * (1 - LIGHT) + CREAM * LIGHT if spec.get('tone') == 'light' else v * mult
             bg = Image.fromarray(np.clip(v, 0, 255).astype(np.uint8)).convert('RGBA')
             out = Image.alpha_composite(bg, ov).convert('RGB')
-            e = min(k + 1, n - k) / (0.3 * FPS)  # fundido con el frame normal en los bordes
+            e = (n - k if a == 0 else min(k + 1, n - k)) / (0.3 * FPS)  # fundido con el frame normal en los bordes
             if e < 1 and os.path.exists(f'{FD}/f{i:04d}.jpg'):
                 out = Image.blend(Image.open(f'{FD}/f{i:04d}.jpg').convert('RGB'), out, max(0.0, e))
             out.save(f'{FD}/f{i:04d}.jpg', quality=92)
