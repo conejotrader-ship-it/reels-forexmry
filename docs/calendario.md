@@ -756,3 +756,9 @@ Voz ElevenLabs Juan Esteban (cierres s7 y s8 compartidos). Escenas usadas hasta 
 - 7 dic 23:30 La bolsa y las fases de la luna (v369, escena 439, carátula `pregunta`; INDICADORES RAROS)
 - 8 dic 3:00 John Law y la burbuja del Misisipi, 1720 (v370, escena 440, carátula `antes_despues`; HISTORIA; tono claro)
 Voz ElevenLabs Juan Esteban. Truco que ahorra llamadas: una generación por reel con «[long pause]» entre frases y corte con los tiempos por palabra que devuelve `creative_get_flow_run_status`. En temas de fondo claro, oscurecer los colores de acento (ver `gen_pages_7dic.py`). Escenas usadas hasta la 440; siguiente 441. Generador: `styles/gen_pages_7dic.py` + `styles/content_7dic.py`.
+
+## 8 dic (escenas 443–445, estilos 6, 4, 3; 3 reels de 30 s)
+- 8 dic 9:30 La Zoom equivocada, 2020 (v373, escena 443, carátula `interfaz`; ERROR ÉPICO)
+- 8 dic 13:00 Robo de 400 kg de oro en Toronto, 2023 (v374, escena 444, carátula `objeto`; ORO CURIOSO)
+- 8 dic 20:00 China compra oro por 25.º mes, nov 2026 (v375, escena 445, carátula `antes_despues`; noticia)
+Plantilla: `styles/gen_pages_cortos.py <content.json>` (campo `style`: base, comic, tiza, neon) + `styles/content_8dic.py`. Kling 4.0 Flash necesita `mode: image-to-video`. Voz: una generación por reel con «[long pause]» y corte por tiempos de palabra. Escenas usadas hasta la 445; siguiente 446.
