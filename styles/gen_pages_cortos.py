@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Plantilla corta de 30 s con varios estilos. Uso: python3 gen_pages_cortos.py <content.json> (lista de specs).
-Campo "style": base | comic | tiza | neon (fondo, colores y paneles distintos por video).
+Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano (fondo, colores y paneles distintos por video).
 Tiempos: gancho 0-3, bloques 3-10, 10-17, 17-24, lección 24-27, tarjeta del robot 27-30."""
 import sys, json, os
 def build(c):
@@ -23,10 +23,11 @@ Object.assign(ST,{txt:'#fff',mu:'#9fb0cc',acc:ACC,pn:'rgba(7,11,22,.94)',c:C,lt:
 ST.bg=t=>{ctx.fillStyle=DK;ctx.fillRect(0,0,W,H);ctx.strokeStyle='rgba(95,212,255,.12)';ctx.lineWidth=3;for(let i=0;i<14;i++){const y=(i*150+t*40)%H;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y-220);ctx.stroke()}};
 function fz(s,sz,maxW){ctx.save();ctx.font=`900 ${sz}px Inter`;const w=ctx.measureText(s).width;ctx.restore();return w>maxW?Math.floor(sz*maxW/w):sz}
 function h0(t,al){ctx.save();ctx.globalAlpha=al;const k=1+.04*eout(prog(t,0,3));ctx.translate(540,640);ctx.scale(k,k);
-  D.hook.forEach((s,i)=>T(s,0,-200+i*200,{font:`900 ${fz(s,170,960)}px Inter`,fill:i==1?C[0]:'#fff',stroke:'rgba(0,0,0,.85)',lw:16}));ctx.restore()}
+  D.hook.forEach((s,i)=>T(s,0,-200+i*200,{font:`900 ${fz(s,170,960)}px Inter`,fill:i==1?C[0]:INK,stroke:INKS,lw:16}));ctx.restore()}
 function blk(i,a){return (t,al)=>{const b=D.blocks[i];ctx.save();ctx.globalAlpha=al;Lb(b.h,540,230,fz(b.h,60,940),C[1],1);bigNum(t,a,540,500,b.big,fz(b.big,260,940),C[0]);
-  Lb(b.sub,540,690,fz(b.sub,46,960),'#fff',eout(prog(t,a+.4,a+.9)));b.cards.forEach((s,j)=>card(t,a+1.3+j*1.2,800+j*170,140,C[j%3],s,null,fz(s,44,880)));ctx.restore()}}
-function les(t,al){ctx.save();ctx.globalAlpha=al;Lb('PARA TU ROBOT',540,430,60,C[1],1);D.lesson.forEach((s,i)=>Lb(s,540,640+i*160,fz(s,130,940),i?C[0]:'#fff',1));ctx.restore()}
+  Lb(b.sub,540,690,fz(b.sub,46,960),INK,eout(prog(t,a+.4,a+.9)));b.cards.forEach((s,j)=>card(t,a+1.3+j*1.2,800+j*170,140,C[j%3],s,null,fz(s,44,880)));ctx.restore()}}
+function les(t,al){ctx.save();ctx.globalAlpha=al;Lb('PARA TU ROBOT',540,430,60,C[1],1);D.lesson.forEach((s,i)=>Lb(s,540,640+i*160,fz(s,130,940),i?C[0]:INK,1));ctx.restore()}
+let INK='#fff',INKS='rgba(0,0,0,.85)';
 const _cta=ctaCard;ctaCard=(t,st)=>{_cta(t,st);const k=eout(prog(t,27,27.5));if(k>0)T('www.trustgoldmry.com',540,1430,{font:'900 46px Inter',fill:'#fff',a:k,stroke:'rgba(0,0,0,.8)'})};
 const STYLE=__STYLE__;
 function halftone(t,col,step,off){ctx.fillStyle=col;for(let y=-step;y<H+step;y+=step)for(let x=-step;x<W+step;x+=step){const r=3+7*Math.abs(Math.sin((x+y)/340+off));ctx.beginPath();ctx.arc(x+(t*30)%step,y+((x/step)%2)*step/2,r,0,7);ctx.fill()}}
@@ -41,6 +42,15 @@ if(STYLE=='neon'){C.splice(0,4,'#ffd23f','#27f5ff','#ff3ea5','#ffffff');ST.c=C;
   ST.bg=t=>{const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#12022b');g.addColorStop(.55,'#3a0a4f');g.addColorStop(.56,'#0a0118');g.addColorStop(1,'#12022b');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
     ctx.save();ctx.strokeStyle='rgba(39,245,255,.55)';ctx.lineWidth=3;for(let i=-9;i<=9;i++){ctx.beginPath();ctx.moveTo(540+i*30,1075);ctx.lineTo(540+i*260,H);ctx.stroke()}for(let i=0;i<10;i++){const k=((i/10+t*.18)%1),y=1075+k*k*845;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}ctx.restore()};
   ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(14,2,32,.92)';RR(x,y,w,h,18);ctx.fill();ctx.shadowColor=col;ctx.shadowBlur=26;ctx.lineWidth=5;ctx.strokeStyle=col;ctx.stroke();ctx.restore()}}
+if(STYLE=='teletipo'){C.splice(0,4,'#ffb52e','#7dffb0','#ff6b5e','#ffffff');ST.c=C;
+  ST.bg=t=>{ctx.fillStyle='#0d1210';ctx.fillRect(0,0,W,H);ctx.save();ctx.font='800 40px Inter';[[60,150],[1110,-120],[1840,110]].forEach(([y,v])=>{ctx.fillStyle='#efe6cc';ctx.fillRect(0,y,W,64);ctx.fillStyle='#1b1b16';const s='XAUUSD ▼   FOMC ···   DXY ▲   XAGUSD ···   ';const w=ctx.measureText(s).width;let x=-(((t*v)%w)+w)%w;for(;x<W;x+=w)ctx.fillText(s,x,y+46);ctx.fillStyle='#0d1210';for(let k=0;k<30;k++){ctx.beginPath();ctx.arc(k*40-(t*v)%40,y+7,5,0,7);ctx.fill()}});ctx.restore()};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(16,24,20,.94)';ctx.fillRect(x,y,w,h);ctx.fillStyle=col;ctx.fillRect(x,y,w,8);ctx.fillRect(x,y+h-8,w,8);ctx.restore()}}
+if(STYLE=='periodico'){C.splice(0,4,'#a3140f','#1d4a7a','#6b4a00','#15110c');ST.c=C;INK='#15110c';INKS='rgba(244,236,218,.95)';Object.assign(ST,{txt:INK,mu:'#4a4136',lt:INK});
+  ST.bg=t=>{ctx.fillStyle='#efe6d2';ctx.fillRect(0,0,W,H);ctx.fillStyle='rgba(30,24,16,.13)';for(let c=0;c<3;c++)for(let i=0;i<80;i++){const y=(i*30-t*35)%2400;ctx.fillRect(50+c*340,(y+2400)%2400-200,300-((i*47+c*13)%90),9)}ctx.fillStyle='#15110c';ctx.fillRect(40,90,W-80,8);ctx.fillRect(40,110,W-80,3)};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(252,247,235,.96)';ctx.fillRect(x,y,w,h);ctx.strokeStyle='#15110c';ctx.lineWidth=4;ctx.strokeRect(x,y,w,h);ctx.fillStyle=col;ctx.fillRect(x,y,18,h);ctx.restore()}}
+if(STYLE=='plano'){C.splice(0,4,'#ffd45c','#9fe8ff','#ff8f7a','#ffffff');ST.c=C;
+  ST.bg=t=>{ctx.fillStyle='#0b3d78';ctx.fillRect(0,0,W,H);for(let x=(t*25)%60;x<W;x+=60)line(x,0,x,H,'rgba(255,255,255,.12)',2);for(let y=0;y<H;y+=60)line(0,y,W,y,'rgba(255,255,255,.12)',2);ctx.save();ctx.strokeStyle='rgba(255,255,255,.7)';ctx.lineWidth=4;ctx.setLineDash([22,14]);ctx.lineDashOffset=-t*90;ctx.beginPath();ctx.moveTo(60,1180);ctx.lineTo(1020,1080);ctx.stroke();ctx.restore();[[60,1180],[1020,1080]].forEach(([x,y])=>{ctx.strokeStyle='#fff';ctx.lineWidth=4;ctx.beginPath();ctx.arc(x,y,16+4*Math.sin(t*6),0,7);ctx.stroke()})};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(6,34,70,.93)';ctx.fillRect(x,y,w,h);ctx.strokeStyle='#fff';ctx.lineWidth=3;ctx.strokeRect(x,y,w,h);ctx.fillStyle=col;[[x-8,y-8],[x+w-12,y-8],[x-8,y+h-12],[x+w-12,y+h-12]].forEach(([a,b])=>ctx.fillRect(a,b,20,20));ctx.restore()}}
 if(ST.cardTxt){const _card=card;card=(t,a,y,h,col,l1,l2,sz)=>{const o=ST.txt;ST.txt=ST.cardTxt;_card(t,a,y,h,col,l1,l2,sz);ST.txt=o}}
 function cover(){ST.bg(3)}
 function draw(t){ST.bg(t);for(const [a,b,fn] of [[0,3.1,h0],[3.1,10.05,blk(0,3.2)],[10.05,17.05,blk(1,10.15)],[17.05,24.05,blk(2,17.15)],[24.05,27.4,les]]){let al=fade(t,a,b);if(a==0&&t<.3)al=1;if(al>0)fn(t,al)}}

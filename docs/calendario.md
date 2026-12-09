@@ -762,3 +762,9 @@ Voz ElevenLabs Juan Esteban. Truco que ahorra llamadas: una generación por reel
 - 8 dic 13:00 Robo de 400 kg de oro en Toronto, 2023 (v374, escena 444, carátula `objeto`; ORO CURIOSO)
 - 8 dic 20:00 China compra oro por 25.º mes, nov 2026 (v375, escena 445, carátula `antes_despues`; noticia)
 Plantilla: `styles/gen_pages_cortos.py <content.json>` (campo `style`: base, comic, tiza, neon) + `styles/content_8dic.py`. Kling 4.0 Flash necesita `mode: image-to-video`. Voz: una generación por reel con «[long pause]» y corte por tiempos de palabra. Escenas usadas hasta la 445; siguiente 446.
+
+## 9 dic (escenas 446–448, estilos 37, 12, 16; 3 reels de 30 s)
+- 9 dic 9:30 Oro ≈ −32 % desde su récord y la Fed decide (v376, escena 446, carátula `grafico`; noticia)
+- 9 dic 13:00 Long Island Iced Tea pasa a Long Blockchain, 2017 (v377, escena 447, carátula `sello`; MERCADOS RAROS; tono claro)
+- 9 dic 20:00 Spread Networks: US$ 300 M por unos milisegundos (v378, escena 448, carátula `cifra`; ROBOTS Y EA)
+Plantilla `styles/gen_pages_cortos.py` (estilos nuevos teletipo, periodico, plano) + `styles/content_cortos_9dic.json`. La frase final se acorta quitando pausas (ffmpeg silenceremove) antes de mezclar. Siguiente escena: 449.

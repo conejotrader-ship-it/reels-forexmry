@@ -1,0 +1,278 @@
+[
+ {
+  "name": "OroFed",
+  "page": "v376_teletipo_oro_fed_9dic2026",
+  "style": "teletipo",
+  "acc": "#ffb52e",
+  "bpm": 110,
+  "prog": [
+   [
+    40,
+    "m"
+   ],
+   [
+    36,
+    "M"
+   ],
+   [
+    38,
+    "M"
+   ],
+   [
+    35,
+    "m"
+   ]
+  ],
+  "hook": [
+   "ORO −32 %",
+   "Y HOY",
+   "DECIDE LA FED"
+  ],
+  "blocks": [
+   {
+    "h": "DESDE SU RÉCORD",
+    "big": "≈ −32 %",
+    "sub": "precio del oro por onza",
+    "cards": [
+     "Enero 2026: ≈ US$ 5.600",
+     "8 de diciembre: ≈ US$ 3.780",
+     "Cifras aproximadas"
+    ]
+   },
+   {
+    "h": "HOY, 9 DE DICIEMBRE",
+    "big": "≈ 95 %",
+    "sub": "probabilidad de subida de tasas",
+    "cards": [
+     "Subida esperada: 0,25 puntos",
+     "Según CME FedWatch (8 dic)",
+     "Es expectativa, no decisión"
+    ]
+   },
+   {
+    "h": "QUÉ ESTÁ CONFIRMADO",
+    "big": "2:00 P. M.",
+    "sub": "hora Colombia: sale la decisión",
+    "cards": [
+     "Confirmado: la reunión es hoy",
+     "No confirmado: el resultado",
+     "Fuentes: Yahoo Finance; USAGOLD"
+    ]
+   }
+  ],
+  "lesson": [
+   "CUIDADO CON",
+   "LA NOTICIA"
+  ],
+  "subs": [
+   [
+    "El oro cayó un tercio.",
+    "El oro cayó un tercio."
+   ],
+   [
+    "En enero tocó su récord, cerca de 5.600 dólares. Ayer rondaba 3.800.",
+    "En enero tocó su récord, cerca de 5.600 dólares. Ayer rondaba 3.800."
+   ],
+   [
+    "Hoy decide la Fed. El mercado calcula cerca de 95% de subida.",
+    "Hoy decide la Fed. El mercado calcula cerca de 95% de subida."
+   ],
+   [
+    "Pero no está confirmado. El anuncio sale a las 2 de la tarde, hora Colombia.",
+    "Pero no está confirmado. El anuncio sale a las 2 de la tarde, hora Colombia."
+   ],
+   [
+    "Para tu robot: cuidado con la noticia.",
+    "Para tu robot: cuidado con la noticia."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "LongBlockchain",
+  "page": "v377_periodico_long_blockchain_2017",
+  "style": "periodico",
+  "acc": "#a3140f",
+  "bpm": 116,
+  "prog": [
+   [
+    38,
+    "m"
+   ],
+   [
+    41,
+    "M"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    36,
+    "M"
+   ]
+  ],
+  "hook": [
+   "VENDÍA TÉ",
+   "+380 %",
+   "CON UN NOMBRE"
+  ],
+  "blocks": [
+   {
+    "h": "DICIEMBRE DE 2017",
+    "big": "TÉ HELADO",
+    "sub": "Long Island Iced Tea Corp.",
+    "cards": [
+     "Vendía té y limonada",
+     "21 de diciembre: nuevo nombre",
+     "Ahora: Long Blockchain"
+    ]
+   },
+   {
+    "h": "EL MISMO DÍA",
+    "big": "≈ +380 %",
+    "sub": "subida máxima durante la sesión",
+    "cards": [
+     "Fiebre del bitcoin",
+     "Aún sin negocio blockchain",
+     "El nombre bastó"
+    ]
+   },
+   {
+    "h": "DESPUÉS",
+    "big": "FUERA",
+    "sub": "del Nasdaq en 2018",
+    "cards": [
+     "2021: la SEC anuló su registro",
+     "2021: demandó a 3 personas",
+     "Fuentes: Fortune; TechCrunch"
+    ]
+   }
+  ],
+  "lesson": [
+   "UN NOMBRE",
+   "NO ES NEGOCIO"
+  ],
+  "subs": [
+   [
+    "Vendían té y se llamaron blockchain.",
+    "Vendían té y se llamaron blockchain."
+   ],
+   [
+    "Diciembre de 2017. Long Island Iced Tea, que vendía té helado, pasa a llamarse Long Blockchain.",
+    "Diciembre de 2017. Long Island Iced Tea, que vendía té helado, pasa a llamarse Long Blockchain."
+   ],
+   [
+    "Ese día la acción llegó a subir cerca de 380%.",
+    "Ese día la acción llegó a subir cerca de 380%."
+   ],
+   [
+    "En 2018 salió del Nasdaq. Luego la SEC demandó a tres personas por información privilegiada.",
+    "En 2018 salió del Nasdaq. Luego la SEC demandó a tres personas por información privilegiada."
+   ],
+   [
+    "Para tu robot: un nombre no es negocio.",
+    "Para tu robot: un nombre no es negocio."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "CableMs",
+  "page": "v378_plano_spread_networks_2010",
+  "style": "plano",
+  "acc": "#ffd45c",
+  "bpm": 120,
+  "prog": [
+   [
+    40,
+    "m"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    38,
+    "M"
+   ],
+   [
+    45,
+    "m"
+   ]
+  ],
+  "hook": [
+   "US$ 300 M",
+   "POR UNOS",
+   "MILISEGUNDOS"
+  ],
+  "blocks": [
+   {
+    "h": "2010: CHICAGO – NUEVA YORK",
+    "big": "1.331 KM",
+    "sub": "un cable casi en línea recta",
+    "cards": [
+     "Empresa: Spread Networks",
+     "En marcha desde 2010",
+     "Costo: ≈ US$ 300 millones"
+    ]
+   },
+   {
+    "h": "IDA Y VUELTA DE LA SEÑAL",
+    "big": "≈ 13 ms",
+    "sub": "antes, cerca de 14,5 ms",
+    "cards": [
+     "1 ms = una milésima de segundo",
+     "Clientes: firmas de trading",
+     "Cifras aproximadas"
+    ]
+   },
+   {
+    "h": "LLEGÓ ALGO MÁS RÁPIDO",
+    "big": "≈ 8,5 ms",
+    "sub": "torres de microondas",
+    "cards": [
+     "2017: acuerdo de venta a Zayo",
+     "Precio: US$ 127 millones",
+     "Fuentes: WatersTechnology; Wikipedia"
+    ]
+   }
+  ],
+  "lesson": [
+   "NO COMPITAS",
+   "EN VELOCIDAD"
+  ],
+  "subs": [
+   [
+    "Millonada por unos milisegundos.",
+    "Millonada por unos milisegundos."
+   ],
+   [
+    "En 2010, Spread Networks tendió un cable casi recto de Chicago a Nueva York. Costó 300 millones.",
+    "En 2010, Spread Networks tendió un cable casi recto de Chicago a Nueva York. Costó 300 millones."
+   ],
+   [
+    "La señal iba y volvía en 13 milisegundos. Antes, unos 14 y medio.",
+    "La señal iba y volvía en 13 milisegundos. Antes, unos 14 y medio."
+   ],
+   [
+    "Luego llegaron las microondas, aún más rápidas. En 2017 la vendían por 127 millones.",
+    "Luego llegaron las microondas, aún más rápidas. En 2017 la vendían por 127 millones."
+   ],
+   [
+    "Para tu robot: no compitas en velocidad.",
+    "Para tu robot: no compitas en velocidad."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ }
+]
