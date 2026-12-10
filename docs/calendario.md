@@ -768,3 +768,9 @@ Plantilla: `styles/gen_pages_cortos.py <content.json>` (campo `style`: base, com
 - 9 dic 13:00 Long Island Iced Tea pasa a Long Blockchain, 2017 (v377, escena 447, carátula `sello`; MERCADOS RAROS; tono claro)
 - 9 dic 20:00 Spread Networks: US$ 300 M por unos milisegundos (v378, escena 448, carátula `cifra`; ROBOTS Y EA)
 Plantilla `styles/gen_pages_cortos.py` (estilos nuevos teletipo, periodico, plano) + `styles/content_cortos_9dic.json`. La frase final se acorta quitando pausas (ffmpeg silenceremove) antes de mezclar. Siguiente escena: 449.
+
+## 10 dic (escenas 449–451, estilos 3, 7, 4; 3 reels de 30 s)
+- 10 dic 9:30 La Fed sube las tasas 0,25 a 4–4,25 %, voto 12-0 (v379, escena 449, carátula `cifra`; noticia confirmada por el comunicado de la Fed; las proyecciones de 2027 se presentan como proyección)
+- 10 dic 13:00 Museo del Oro de Bogotá: ≈ 34.000 piezas, colección desde 1939, Balsa Muisca (v380, escena 450, carátula `cifra`; ORO CURIOSO)
+- 10 dic 20:00 Beardstown Ladies: 23,4 % anunciado vs 9,1 % real, 1984–1993 (v381, escena 451, carátula `antes_despues`; ERROR ÉPICO)
+Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_10dic.json`. Voz: una generación por reel con «[long pause]» y corte por tiempos de palabra; la frase final se acorta quitando pausas (silenceremove). Siguiente escena: 452.

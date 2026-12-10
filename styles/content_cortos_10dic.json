@@ -1,0 +1,278 @@
+[
+ {
+  "name": "FedSube",
+  "page": "v379_neon_fed_sube_tasas_9dic2026",
+  "style": "neon",
+  "acc": "#ffd23f",
+  "bpm": 112,
+  "prog": [
+   [
+    40,
+    "m"
+   ],
+   [
+    36,
+    "M"
+   ],
+   [
+    38,
+    "M"
+   ],
+   [
+    35,
+    "m"
+   ]
+  ],
+  "hook": [
+   "LA FED SUBIÓ",
+   "LAS TASAS",
+   "+0,25"
+  ],
+  "blocks": [
+   {
+    "h": "DECISIÓN DEL 9 DE DIC",
+    "big": "4 – 4,25 %",
+    "sub": "nuevo rango de la tasa de la Fed",
+    "cards": [
+     "Subió 0,25 puntos",
+     "Anuncio: 2:00 p. m. (hora del Este)",
+     "Fuente: comunicado de la Fed"
+    ]
+   },
+   {
+    "h": "LA VOTACIÓN",
+    "big": "12 – 0",
+    "sub": "votos a favor del alza",
+    "cards": [
+     "Fue unánime",
+     "Proyección: más alzas en 2027",
+     "Una proyección no es garantía"
+    ]
+   },
+   {
+    "h": "¿Y EL ORO?",
+    "big": "≈ US$ 3.770",
+    "sub": "oro por onza, cotización del 9 dic",
+    "cards": [
+     "Cifra aproximada",
+     "Confirmado: el alza de 0,25",
+     "Fuentes: Fed; Reuters"
+    ]
+   }
+  ],
+  "lesson": [
+   "CUIDA EL",
+   "RIESGO"
+  ],
+  "subs": [
+   [
+    "La Fed subió las tasas.",
+    "La Fed subió las tasas."
+   ],
+   [
+    "Ayer la Fed subió la tasa un cuarto de punto, a un rango de 4 a 4,25 %.",
+    "Ayer la Fed subió la tasa un cuarto de punto, hasta un rango de cuatro a cuatro y cuarto por ciento."
+   ],
+   [
+    "Fue unánime, 12 votos a 0. Y proyectan más alzas en 2027.",
+    "Fue unánime, doce votos a cero. Y proyectan más alzas en dos mil veintisiete."
+   ],
+   [
+    "El oro rondaba 3.770 dólares ese día. Es una cifra aproximada.",
+    "El oro rondaba tres mil setecientos setenta dólares ese día. Es una cifra aproximada."
+   ],
+   [
+    "Para tu robot: cuida el riesgo en la Fed.",
+    "Para tu robot: cuida el riesgo en la Fed."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "MuseoOro",
+  "page": "v380_base_museo_del_oro_bogota",
+  "style": "base",
+  "acc": "#ffc83d",
+  "bpm": 104,
+  "prog": [
+   [
+    38,
+    "m"
+   ],
+   [
+    41,
+    "M"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    36,
+    "M"
+   ]
+  ],
+  "hook": [
+   "≈ 34.000",
+   "PIEZAS DE ORO",
+   "EN BOGOTÁ"
+  ],
+  "blocks": [
+   {
+    "h": "BANCO DE LA REPÚBLICA",
+    "big": "1939",
+    "sub": "empezó la colección",
+    "cards": [
+     "Museo del Oro, Bogotá",
+     "Orfebrería prehispánica",
+     "Fuente: Banco de la República"
+    ]
+   },
+   {
+    "h": "LA COLECCIÓN HOY",
+    "big": "≈ 34.000",
+    "sub": "piezas de oro",
+    "cards": [
+     "Pueblos muiscas y tayronas",
+     "Cifra aproximada",
+     "Fuente: Colombia Travel"
+    ]
+   },
+   {
+    "h": "LA BALSA MUISCA",
+    "big": "EL DORADO",
+    "sub": "el ritual detrás de la leyenda",
+    "cards": [
+     "Un cacique cubierto de oro",
+     "Una ofrenda en un lago sagrado",
+     "Fuente: Banco de la República"
+    ]
+   }
+  ],
+  "lesson": [
+   "ENTIENDE EL",
+   "ORO QUE OPERAS"
+  ],
+  "subs": [
+   [
+    "Hay 34.000 piezas de oro en Bogotá.",
+    "Hay treinta y cuatro mil piezas de oro en Bogotá."
+   ],
+   [
+    "Su colección empezó en 1939, en el Banco de la República.",
+    "Su colección empezó en mil novecientos treinta y nueve, en el Banco de la República."
+   ],
+   [
+    "Hoy guarda unas 34.000 piezas de pueblos como los muiscas y tayronas.",
+    "Hoy guarda unas treinta y cuatro mil piezas de pueblos como los muiscas y tayronas."
+   ],
+   [
+    "Su joya es la Balsa Muisca, el ritual detrás de El Dorado.",
+    "Su joya es la Balsa Muisca, el ritual detrás de El Dorado."
+   ],
+   [
+    "Para tu robot: entiende el oro que operas.",
+    "Para tu robot: entiende el oro que operas."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "Beardstown",
+  "page": "v381_tiza_beardstown_ladies_1998",
+  "style": "tiza",
+  "acc": "#ffe58a",
+  "bpm": 108,
+  "prog": [
+   [
+    36,
+    "M"
+   ],
+   [
+    40,
+    "m"
+   ],
+   [
+    41,
+    "M"
+   ],
+   [
+    38,
+    "m"
+   ]
+  ],
+  "hook": [
+   "DECÍAN 23,4 %",
+   "AL AÑO",
+   "ERA 9,1 %"
+  ],
+  "blocks": [
+   {
+    "h": "ILLINOIS, 1984–1993",
+    "big": "23,4 %",
+    "sub": "rendimiento anual que anunciaban",
+    "cards": [
+     "Un club de inversión de mujeres",
+     "Vendieron un libro con su método",
+     "Fuente: CNN (1998)"
+    ]
+   },
+   {
+    "h": "AUDITORÍA, MARZO 1998",
+    "big": "9,1 %",
+    "sub": "rendimiento real por año",
+    "cards": [
+     "Price Waterhouse lo revisó",
+     "Hubo un error de cálculo",
+     "Fuentes: CNN; NPR"
+    ]
+   },
+   {
+    "h": "LA BOLSA EN ESE PERIODO",
+    "big": "≈ 15 %",
+    "sub": "subió el mercado por año",
+    "cards": [
+     "Ellas, realmente: 9,1 %",
+     "Mercado: ≈ 15 % (aprox.)",
+     "El club pidió disculpas"
+    ]
+   }
+  ],
+  "lesson": [
+   "AUDITA",
+   "TU BACKTEST"
+  ],
+  "subs": [
+   [
+    "Decían ganar 23 %. Era 9.",
+    "Decían ganar veintitrés por ciento. Era nueve."
+   ],
+   [
+    "Un club de mujeres de Illinois decía ganar 23,4 % anual y vendió libros.",
+    "Un club de mujeres de Illinois decía ganar veintitrés coma cuatro por ciento anual, y vendió libros."
+   ],
+   [
+    "En 1998, una auditoría halló un error de cálculo. El real: 9,1 %.",
+    "En mil novecientos noventa y ocho, una auditoría halló un error de cálculo. El real: nueve por ciento."
+   ],
+   [
+    "La bolsa subió cerca de 15 %. El club pidió disculpas.",
+    "La bolsa subió cerca de quince por ciento. El club pidió disculpas."
+   ],
+   [
+    "Para tu robot: audita tu backtest.",
+    "Para tu robot: audita tu backtest."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ }
+]
