@@ -774,3 +774,9 @@ Plantilla `styles/gen_pages_cortos.py` (estilos nuevos teletipo, periodico, plan
 - 10 dic 13:00 Museo del Oro de Bogotá: ≈ 34.000 piezas, colección desde 1939, Balsa Muisca (v380, escena 450, carátula `cifra`; ORO CURIOSO)
 - 10 dic 20:00 Beardstown Ladies: 23,4 % anunciado vs 9,1 % real, 1984–1993 (v381, escena 451, carátula `antes_despues`; ERROR ÉPICO)
 Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_10dic.json`. Voz: una generación por reel con «[long pause]» y corte por tiempos de palabra; la frase final se acorta quitando pausas (silenceremove). Siguiente escena: 452.
+
+## 11 dic (escenas 452–454, estilos 6, 12, 37; 3 reels de 30 s)
+- 11 dic 9:30 Zillow y su algoritmo: 27.000 casas compradas 2018–2021, cierre en nov. 2021 con ≈ 25 % de plantilla (v382, escena 452, carátula `interfaz`; ROBOTS Y EA)
+- 11 dic 13:00 Newton y la guinea de 21 chelines, 1717 (v383, escena 453, carátula `objeto`; ORO CURIOSO; «patrón oro por accidente» presentado como tesis de un análisis, no como hecho; tono claro)
+- 11 dic 20:00 10.000 bitcoins por 2 pizzas, 22 mayo 2010 (v384, escena 454, carátula `cifra`; PERSONAJES)
+Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_11dic.json`. Una locución por subtítulo (ElevenLabs); la lección y la frase final se comprimen con silenceremove antes de mezclar (tempo final ≈ 1,15–1,19). Siguiente escena: 455.
