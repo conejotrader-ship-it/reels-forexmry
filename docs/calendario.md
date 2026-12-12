@@ -780,3 +780,9 @@ Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_10dic.json`. Voz
 - 11 dic 13:00 Newton y la guinea de 21 chelines, 1717 (v383, escena 453, carátula `objeto`; ORO CURIOSO; «patrón oro por accidente» presentado como tesis de un análisis, no como hecho; tono claro)
 - 11 dic 20:00 10.000 bitcoins por 2 pizzas, 22 mayo 2010 (v384, escena 454, carátula `cifra`; PERSONAJES)
 Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_11dic.json`. Una locución por subtítulo (ElevenLabs); la lección y la frase final se comprimen con silenceremove antes de mezclar (tempo final ≈ 1,15–1,19). Siguiente escena: 455.
+
+## 12 dic (escenas 455–457, estilos 4, 3, 16; 3 reels de 30 s)
+- 12 dic 9:30 Barra de oro de 1 kg con núcleo de tungsteno (v385, escena 455, carátula `objeto`; ORO CURIOSO; caso del Reino Unido sin fecha en la fuente)
+- 12 dic 13:00 Medallion Fund: 66,1 % anual antes de comisiones y 39,1 % neto, 1988–2018 (v386, escena 456, carátula `cifra`; ROBOTS Y EA; cifras de la reconstrucción de Zuckerman citada por Bloomberg Opinión; no se afirma año de fundación ni de cierre)
+- 12 dic 20:00 Piedras rai de Yap: ≈ 1.800 kg, extraída en Palau, llegó en 1904 (v387, escena 457, carátula `sello`; MERCADOS RAROS; no se cuenta la leyenda de la piedra hundida, no verificada)
+Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_12dic.json`. Una locución por subtítulo (ElevenLabs); lección y frase final comprimidas con silenceremove. Siguiente escena: 458.
