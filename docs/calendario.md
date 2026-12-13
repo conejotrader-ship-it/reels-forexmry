@@ -786,3 +786,9 @@ Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_11dic.json`. Una
 - 12 dic 13:00 Medallion Fund: 66,1 % anual antes de comisiones y 39,1 % neto, 1988–2018 (v386, escena 456, carátula `cifra`; ROBOTS Y EA; cifras de la reconstrucción de Zuckerman citada por Bloomberg Opinión; no se afirma año de fundación ni de cierre)
 - 12 dic 20:00 Piedras rai de Yap: ≈ 1.800 kg, extraída en Palau, llegó en 1904 (v387, escena 457, carátula `sello`; MERCADOS RAROS; no se cuenta la leyenda de la piedra hundida, no verificada)
 Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_12dic.json`. Una locución por subtítulo (ElevenLabs); lección y frase final comprimidas con silenceremove. Siguiente escena: 458.
+
+## 13 dic (escenas 458–460, estilos 14, 11, 44; 3 reels de 30 s)
+- 13 dic 9:30 Buda de oro de Bangkok escondido bajo yeso: ≈ 5,5 t y 3 m, quedó al descubierto el 25 may 1955 (v388, escena 458, carátula `objeto`; ORO CURIOSO; no decir «macizo»: el oro mide 1–1,5 cm de grosor)
+- 13 dic 13:00 Nvidia −5,5 % el 10 dic tras la pausa del centro de datos de Nscale por financiación (v389, escena 459, carátula `grafico`; NOTICIA IA y mercados)
+- 13 dic 20:00 El Turco, el «robot» ajedrecista de 1770 con un humano dentro (v390, escena 460, carátula `pregunta`; ROBOTS Y EA; la partida con Napoleón se presenta como «se cuenta»)
+Plantilla `styles/gen_pages_cortos.py` (estilos nuevos lingotes, ambar, ajedrez) + `styles/content_cortos_13dic.json`. Una locución por subtítulo (ElevenLabs); lección y frase final comprimidas con silenceremove. Siguiente escena: 461.

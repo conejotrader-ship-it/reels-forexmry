@@ -1,0 +1,278 @@
+[
+ {
+  "name": "Buda",
+  "page": "v388_lingotes_buda_de_oro_bajo_yeso",
+  "style": "lingotes",
+  "acc": "#ffd45c",
+  "bpm": 96,
+  "prog": [
+   [
+    38,
+    "m"
+   ],
+   [
+    41,
+    "M"
+   ],
+   [
+    36,
+    "M"
+   ],
+   [
+    43,
+    "m"
+   ]
+  ],
+  "hook": [
+   "5,5 TONELADAS",
+   "DE ORO",
+   "BAJO YESO"
+  ],
+  "blocks": [
+   {
+    "h": "BANGKOK, TAILANDIA",
+    "big": "≈ 200",
+    "sub": "años cubierto de yeso",
+    "cards": [
+     "Parecía una estatua de yeso",
+     "Nadie veía lo que tenía dentro",
+     "Fuente: Wikipedia"
+    ]
+   },
+   {
+    "h": "25 DE MAYO DE 1955",
+    "big": "CRAC",
+    "sub": "se rompieron las cuerdas",
+    "cards": [
+     "Lo estaban cambiando de sitio",
+     "El golpe quebró el yeso",
+     "Fuente: Guinness World Records"
+    ]
+   },
+   {
+    "h": "LO QUE HABÍA DENTRO",
+    "big": "3 m",
+    "sub": "de estatua de oro",
+    "cards": [
+     "≈ 5,5 toneladas",
+     "Quizá la taparon contra ladrones",
+     "Fuente: Guinness World Records"
+    ]
+   }
+  ],
+  "lesson": [
+   "MIRA",
+   "POR DENTRO"
+  ],
+  "subs": [
+   [
+    "5,5 toneladas de oro bajo yeso.",
+    "Cinco toneladas y media de oro."
+   ],
+   [
+    "En Bangkok había un Buda cubierto de yeso. Así casi 200 años.",
+    "En Bangkok había un Buda cubierto de yeso. Estuvo así casi doscientos años."
+   ],
+   [
+    "En 1955 lo movieron, se rompieron las cuerdas y el yeso se quebró.",
+    "En mil novecientos cincuenta y cinco lo movieron, se rompieron las cuerdas y el yeso se quebró."
+   ],
+   [
+    "Debajo había una estatua de oro de 3 m. Quizá la taparon para que no la robaran.",
+    "Debajo había una estatua de oro de tres metros. Quizá la taparon para que no la robaran."
+   ],
+   [
+    "Para tu robot: mira qué hay por dentro.",
+    "Para tu robot: mira qué hay por dentro."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "Nvidia",
+  "page": "v389_ambar_caida_ia_nvidia_10dic",
+  "style": "ambar",
+  "acc": "#ffb000",
+  "bpm": 112,
+  "prog": [
+   [
+    40,
+    "m"
+   ],
+   [
+    36,
+    "M"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    38,
+    "m"
+   ]
+  ],
+  "hook": [
+   "NVIDIA",
+   "−5,5 %",
+   "EN UN DÍA"
+  ],
+  "blocks": [
+   {
+    "h": "10 DE DICIEMBRE",
+    "big": "PAUSA",
+    "sub": "centro de datos de 8 GW",
+    "cards": [
+     "Nscale, respaldada por Nvidia",
+     "«Mientras resolvemos la financiación»",
+     "Fuente: TechCrunch"
+    ]
+   },
+   {
+    "h": "EL CONTAGIO",
+    "big": "−3 %",
+    "sub": "Nasdaq, 10 dic",
+    "cards": [
+     "Nvidia: −5,5 %",
+     "KOSPI −4,6 % · Taiwán −5 % (11 dic)",
+     "Fuente: Reuters"
+    ]
+   },
+   {
+    "h": "VIERNES 11 DIC",
+    "big": "REBOTE",
+    "sub": "pero la semana, en rojo",
+    "cards": [
+     "Nasdaq 100: +1,3 %",
+     "No borró la caída",
+     "Fuentes: Bloomberg, CNBC"
+    ]
+   }
+  ],
+  "lesson": [
+   "LIMITA",
+   "EL RIESGO"
+  ],
+  "subs": [
+   [
+    "Nvidia cayó 5,5 % en un día.",
+    "Nvidia cayó más de cinco por ciento."
+   ],
+   [
+    "El 10 dic, Nscale pausó un enorme centro de datos de IA: faltaba financiación.",
+    "El jueves, la empresa Nscale pausó un enorme centro de datos. Faltaba dinero."
+   ],
+   [
+    "El Nasdaq cayó más de 3 %. Corea y Taiwán, cerca de 5 %.",
+    "El Nasdaq cayó más de tres por ciento. Corea y Taiwán, cerca de cinco."
+   ],
+   [
+    "El viernes hubo rebote, pero el Nasdaq cerró la semana en rojo.",
+    "El viernes hubo rebote, pero el Nasdaq cerró la semana en rojo."
+   ],
+   [
+    "Para tu robot: limita el riesgo.",
+    "Para tu robot: limita el riesgo."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "Turco",
+  "page": "v390_ajedrez_turco_robot_con_humano",
+  "style": "ajedrez",
+  "acc": "#f2c66d",
+  "bpm": 104,
+  "prog": [
+   [
+    36,
+    "m"
+   ],
+   [
+    41,
+    "m"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    38,
+    "m"
+   ]
+  ],
+  "hook": [
+   "EL ROBOT",
+   "TENÍA UN",
+   "HUMANO DENTRO"
+  ],
+  "blocks": [
+   {
+    "h": "VIENA, 1770",
+    "big": "1770",
+    "sub": "el «robot» que jugaba ajedrez",
+    "cards": [
+     "Creado por Wolfgang von Kempelen",
+     "Ganaba la mayoría de partidas",
+     "Fuente: Wikipedia"
+    ]
+   },
+   {
+    "h": "RIVALES FAMOSOS",
+    "big": "NAPOLEÓN",
+    "sub": "según se cuenta",
+    "cards": [
+     "Se cuenta que jugó en 1809",
+     "También Benjamin Franklin",
+     "Fuente: History.com"
+    ]
+   },
+   {
+    "h": "EL TRUCO",
+    "big": "UN HOMBRE",
+    "sub": "escondido en el mueble",
+    "cards": [
+     "Asiento deslizante",
+     "Imanes bajo las piezas",
+     "Ardió en un incendio en 1854"
+    ]
+   }
+  ],
+  "lesson": [
+   "PIDE VER",
+   "CÓMO DECIDE"
+  ],
+  "subs": [
+   [
+    "Este robot escondía un humano.",
+    "Este robot escondía un humano."
+   ],
+   [
+    "En 1770 apareció en Viena una máquina que jugaba ajedrez. Ganaba casi siempre.",
+    "En mil setecientos setenta apareció en Viena una máquina que jugaba ajedrez. Ganaba casi siempre."
+   ],
+   [
+    "Se cuenta que jugó contra Napoleón y Benjamin Franklin. Recorrió Europa y América.",
+    "Se cuenta que jugó contra Napoleón y Benjamin Franklin. Recorrió Europa y América."
+   ],
+   [
+    "El secreto: dentro iba un ajedrecista escondido, que seguía las piezas con imanes.",
+    "El secreto: dentro iba un ajedrecista escondido, que seguía las piezas con imanes."
+   ],
+   [
+    "Para tu robot: pide ver cómo decide.",
+    "Para tu robot: pide ver cómo decide."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ }
+]

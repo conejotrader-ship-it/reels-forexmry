@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Plantilla corta de 30 s con varios estilos. Uso: python3 gen_pages_cortos.py <content.json> (lista de specs).
-Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano (fondo, colores y paneles distintos por video).
+Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano | lingotes | ambar | ajedrez (fondo, colores y paneles distintos por video).
 Tiempos: gancho 0-3, bloques 3-10, 10-17, 17-24, lección 24-27, tarjeta del robot 27-30."""
 import sys, json, os
 def build(c):
@@ -51,6 +51,17 @@ if(STYLE=='periodico'){C.splice(0,4,'#a3140f','#1d4a7a','#6b4a00','#15110c');ST.
 if(STYLE=='plano'){C.splice(0,4,'#ffd45c','#9fe8ff','#ff8f7a','#ffffff');ST.c=C;
   ST.bg=t=>{ctx.fillStyle='#0b3d78';ctx.fillRect(0,0,W,H);for(let x=(t*25)%60;x<W;x+=60)line(x,0,x,H,'rgba(255,255,255,.12)',2);for(let y=0;y<H;y+=60)line(0,y,W,y,'rgba(255,255,255,.12)',2);ctx.save();ctx.strokeStyle='rgba(255,255,255,.7)';ctx.lineWidth=4;ctx.setLineDash([22,14]);ctx.lineDashOffset=-t*90;ctx.beginPath();ctx.moveTo(60,1180);ctx.lineTo(1020,1080);ctx.stroke();ctx.restore();[[60,1180],[1020,1080]].forEach(([x,y])=>{ctx.strokeStyle='#fff';ctx.lineWidth=4;ctx.beginPath();ctx.arc(x,y,16+4*Math.sin(t*6),0,7);ctx.stroke()})};
   ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(6,34,70,.93)';ctx.fillRect(x,y,w,h);ctx.strokeStyle='#fff';ctx.lineWidth=3;ctx.strokeRect(x,y,w,h);ctx.fillStyle=col;[[x-8,y-8],[x+w-12,y-8],[x-8,y+h-12],[x+w-12,y+h-12]].forEach(([a,b])=>ctx.fillRect(a,b,20,20));ctx.restore()}}
+if(STYLE=='lingotes'){C.splice(0,4,'#ffd45c','#fff0b8','#ff9a5c','#ffffff');ST.c=C;
+  function bar(x,y,w,h){const g=ctx.createLinearGradient(x,y,x+w,y+h);g.addColorStop(0,'#fbe39a');g.addColorStop(.45,'#c8942a');g.addColorStop(1,'#7a5312');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x+28,y);ctx.lineTo(x+w-28,y);ctx.lineTo(x+w,y+h);ctx.lineTo(x,y+h);ctx.closePath();ctx.fill()}
+  ST.bg=t=>{ctx.fillStyle='#160f06';ctx.fillRect(0,0,W,H);ctx.save();ctx.globalAlpha=.24;for(let r=0;r<22;r++){const off=((r%2)*140+t*(r%2?34:-34))%280;for(let x=-560;x<W+280;x+=280)bar(x+off,r*92,262,74)}ctx.restore();const sx=((t*420)%2400)-600;const g=ctx.createLinearGradient(sx,0,sx+360,260);g.addColorStop(0,'rgba(255,235,160,0)');g.addColorStop(.5,'rgba(255,235,160,.14)');g.addColorStop(1,'rgba(255,235,160,0)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H)};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(24,16,4,.95)';RR(x,y,w,h,12);ctx.fill();ctx.lineWidth=6;ctx.strokeStyle='#c8942a';ctx.stroke();ctx.fillStyle=col;ctx.fillRect(x+16,y+16,14,h-32);ctx.restore()}}
+if(STYLE=='ambar'){C.splice(0,4,'#ffb000','#ffd98a','#ff5a3c','#ffffff');ST.c=C;
+  const R=rng(11),L=[...Array(60)].map(()=>[...Array(3)].map(()=>60+R()*220));
+  ST.bg=t=>{ctx.fillStyle='#0b0700';ctx.fillRect(0,0,W,H);ctx.save();ctx.fillStyle='rgba(255,176,0,.17)';for(let i=0;i<44;i++){const k=(i+Math.floor(t*5))%60,y=i*46+40;let x=50;L[k].forEach(w=>{ctx.fillRect(x,y,w,14);x+=w+36})}ctx.fillStyle='rgba(255,176,0,.05)';for(let y=0;y<H;y+=8)ctx.fillRect(0,y,W,3);ctx.fillStyle='rgba(255,176,0,.08)';ctx.fillRect(0,(t*520)%H,W,120);ctx.strokeStyle='#ffb000';ctx.lineWidth=4;ctx.strokeRect(28,28,W-56,H-56);ctx.restore()};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(18,11,0,.95)';ctx.fillRect(x,y,w,h);ctx.strokeStyle=col;ctx.lineWidth=4;ctx.strokeRect(x,y,w,h);ctx.fillStyle=col;ctx.fillRect(x,y,w,12);ctx.restore()}}
+if(STYLE=='ajedrez'){C.splice(0,4,'#f2c66d','#a9e4c9','#ff8a70','#ffffff');ST.c=C;
+  ST.bg=t=>{ctx.fillStyle='#1b120d';ctx.fillRect(0,0,W,H);const s=180,o=(t*30)%(s*2);ctx.fillStyle='rgba(242,214,170,.11)';for(let j=-2;j<13;j++)for(let i=-2;i<8;i++)if((i+j)&1)ctx.fillRect(i*s+o,j*s+o,s,s);ctx.save();ctx.strokeStyle='rgba(242,198,109,.7)';ctx.lineWidth=8;ctx.strokeRect(30,30,W-60,H-60);ctx.lineWidth=3;ctx.strokeRect(52,52,W-104,H-104);ctx.restore()};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(30,18,10,.95)';ctx.fillRect(x,y,w,h);ctx.strokeStyle='#f2c66d';ctx.lineWidth=4;ctx.strokeRect(x,y,w,h);for(let k=0;k<Math.floor(h/16)-0;k++){if(6+(k+1)*16>h)break;ctx.fillStyle=k&1?col:'#1b120d';ctx.fillRect(x+6,y+6+k*16,16,16)}ctx.restore()}}
 if(ST.cardTxt){const _card=card;card=(t,a,y,h,col,l1,l2,sz)=>{const o=ST.txt;ST.txt=ST.cardTxt;_card(t,a,y,h,col,l1,l2,sz);ST.txt=o}}
 function cover(){ST.bg(3)}
 function draw(t){ST.bg(t);for(const [a,b,fn] of [[0,3.1,h0],[3.1,10.05,blk(0,3.2)],[10.05,17.05,blk(1,10.15)],[17.05,24.05,blk(2,17.15)],[24.05,27.4,les]]){let al=fade(t,a,b);if(a==0&&t<.3)al=1;if(al>0)fn(t,al)}}
