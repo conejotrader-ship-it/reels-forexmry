@@ -1,0 +1,278 @@
+[
+ {
+  "name": "Brinks",
+  "page": "v391_burbujas_brinks_mat_1983",
+  "style": "burbujas",
+  "acc": "#ffd45c",
+  "bpm": 104,
+  "prog": [
+   [
+    38,
+    "m"
+   ],
+   [
+    41,
+    "M"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    36,
+    "m"
+   ]
+  ],
+  "hook": [
+   "BUSCABAN",
+   "BILLETES:",
+   "3 T DE ORO"
+  ],
+  "blocks": [
+   {
+    "h": "LONDRES, 26 NOV 1983",
+    "big": "≈ £1 M",
+    "sub": "en pesetas esperaban robar",
+    "cards": [
+     "6 ladrones en un almacén",
+     "Cerca del aeropuerto de Heathrow",
+     "Fuente: Wikipedia"
+    ]
+   },
+   {
+    "h": "LO QUE ENCONTRARON",
+    "big": "3 t",
+    "sub": "de oro puro",
+    "cards": [
+     "6.800 lingotes",
+     "≈ £26 millones de entonces",
+     "Iba rumbo a Hong Kong"
+    ]
+   },
+   {
+    "h": "¿Y EL ORO?",
+    "big": "PERDIDO",
+    "sub": "gran parte nunca apareció",
+    "cards": [
+     "Hubo varias condenas",
+     "Se cree que parte se fundió",
+     "Fuentes: Wikipedia, CBC"
+    ]
+   }
+  ],
+  "lesson": [
+   "TEN UN",
+   "PLAN B"
+  ],
+  "subs": [
+   [
+    "Buscaban billetes: hallaron oro.",
+    "Buscaban billetes y hallaron oro."
+   ],
+   [
+    "En 1983, seis ladrones entraron a un almacén de Londres por cerca de £1 M en pesetas.",
+    "En mil novecientos ochenta y tres, seis ladrones fueron a un almacén de Londres por pesetas."
+   ],
+   [
+    "Encontraron 3 toneladas de oro: 6.800 lingotes, unos £26 millones.",
+    "Encontraron tres toneladas de oro: seis mil ochocientos lingotes."
+   ],
+   [
+    "Hubo condenas, pero gran parte del oro nunca apareció.",
+    "Hubo condenas, pero gran parte del oro nunca apareció."
+   ],
+   [
+    "Para tu robot: ten un plan para lo inesperado.",
+    "Para tu robot: ten un plan para lo inesperado."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "Bancos",
+  "page": "v392_holo_tres_bancos_centrales_17dic2026",
+  "style": "holo",
+  "acc": "#6ff3ff",
+  "bpm": 112,
+  "prog": [
+   [
+    40,
+    "m"
+   ],
+   [
+    36,
+    "M"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    38,
+    "m"
+   ]
+  ],
+  "hook": [
+   "3 BANCOS",
+   "CENTRALES",
+   "EN 2 DÍAS"
+  ],
+  "blocks": [
+   {
+    "h": "JUEVES 17 DIC",
+    "big": "BCE",
+    "sub": "se espera +0,25, a 2,75 %",
+    "cards": [
+     "Inglaterra decide el mismo día",
+     "Londres: mercado y expertos no coinciden",
+     "Son expectativas, no decisiones"
+    ]
+   },
+   {
+    "h": "VIERNES 18 DIC",
+    "big": "1,50 %",
+    "sub": "Japón: alza esperada",
+    "cards": [
+     "Sería subir 0,25 puntos",
+     "La Fed ya subió el 9 de diciembre",
+     "Fuente: financialmarkets.com"
+    ]
+   },
+   {
+    "h": "EL ORO",
+    "big": "−1,6 %",
+    "sub": "la semana pasada",
+    "cards": [
+     "≈ US$ 3.744 la onza",
+     "Dato del lunes en Asia",
+     "Fuente: Reuters"
+    ]
+   }
+  ],
+  "lesson": [
+   "MIRA EL",
+   "CALENDARIO"
+  ],
+  "subs": [
+   [
+    "Tres bancos centrales en dos días.",
+    "Tres bancos centrales en dos días."
+   ],
+   [
+    "El jueves deciden Europa y Reino Unido. Europa subiría; en Londres hay dudas.",
+    "El jueves deciden Europa y Reino Unido. Europa subiría tasas. En Londres hay dudas."
+   ],
+   [
+    "El viernes decide Japón. Se espera que suba a 1,5 %.",
+    "El viernes decide Japón. Se espera que suba a uno coma cinco por ciento."
+   ],
+   [
+    "El oro perdió 1,6 % la semana pasada. Nada está decidido.",
+    "El oro perdió uno coma seis por ciento la semana pasada. Nada está decidido."
+   ],
+   [
+    "Para tu robot: mira el calendario antes de operar.",
+    "Para tu robot: mira el calendario antes de operar."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "Read",
+  "page": "v393_crt_conserje_ronald_read",
+  "style": "crt",
+  "acc": "#7dff8a",
+  "bpm": 96,
+  "prog": [
+   [
+    36,
+    "m"
+   ],
+   [
+    41,
+    "m"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    38,
+    "m"
+   ]
+  ],
+  "hook": [
+   "EL CONSERJE",
+   "DE US$",
+   "8 MILLONES"
+  ],
+  "blocks": [
+   {
+    "h": "VERMONT, EE. UU.",
+    "big": "25 años",
+    "sub": "casi, en una gasolinera",
+    "cards": [
+     "Después limpió una tienda",
+     "Vivía con mucha sencillez",
+     "Fuente: Wikipedia"
+    ]
+   },
+   {
+    "h": "MURIÓ EN 2014",
+    "big": "≈ US$ 8 M",
+    "sub": "a los 92 años",
+    "cards": [
+     "Gran parte en acciones",
+     "Reinvertía los dividendos",
+     "Fuente: CNBC"
+    ]
+   },
+   {
+    "h": "SU CARTERA",
+    "big": "95+",
+    "sub": "acciones distintas",
+    "cards": [
+     "Muchas, durante décadas",
+     "US$ 4,8 M a un hospital",
+     "US$ 1,2 M a una biblioteca"
+    ]
+   }
+  ],
+  "lesson": [
+   "PIENSA",
+   "EN AÑOS"
+  ],
+  "subs": [
+   [
+    "El conserje que dejó millones.",
+    "El conserje que dejó millones."
+   ],
+   [
+    "Ronald Read trabajó en una gasolinera y luego limpiando una tienda. Vivía sencillo.",
+    "Ronald Read trabajó en una gasolinera y luego limpiando una tienda. Vivía sencillo."
+   ],
+   [
+    "Murió a los 92 años con casi US$ 8 millones, gran parte en acciones.",
+    "Murió a los noventa y dos años con casi ocho millones de dólares."
+   ],
+   [
+    "Dejó US$ 6 M a un hospital y a una biblioteca.",
+    "Dejó seis millones a un hospital y a una biblioteca."
+   ],
+   [
+    "Para tu robot: piensa en años, no en días.",
+    "Para tu robot: piensa en años, no en días."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ }
+]

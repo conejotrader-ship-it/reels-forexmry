@@ -792,3 +792,9 @@ Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_12dic.json`. Una
 - 13 dic 13:00 Nvidia −5,5 % el 10 dic tras la pausa del centro de datos de Nscale por financiación (v389, escena 459, carátula `grafico`; NOTICIA IA y mercados)
 - 13 dic 20:00 El Turco, el «robot» ajedrecista de 1770 con un humano dentro (v390, escena 460, carátula `pregunta`; ROBOTS Y EA; la partida con Napoleón se presenta como «se cuenta»)
 Plantilla `styles/gen_pages_cortos.py` (estilos nuevos lingotes, ambar, ajedrez) + `styles/content_cortos_13dic.json`. Una locución por subtítulo (ElevenLabs); lección y frase final comprimidas con silenceremove. Siguiente escena: 461.
+
+## 14 dic (escenas 461–463, estilos 48, 39, 38; 3 reels de 30 s)
+- 14 dic 9:30 Robo Brink's-Mat, 1983: buscaban ≈ £1 M en pesetas y hallaron 3 t de oro (v391, escena 461, carátula `objeto`; ORO CURIOSO)
+- 14 dic 13:00 BCE y Banco de Inglaterra (17 dic) y Banco de Japón (18 dic); son expectativas, no decisiones (v392, escena 462, carátula `pregunta`; NOTICIA)
+- 14 dic 20:00 Ronald Read, el conserje de ≈ US$ 8 M (v393, escena 463, carátula `sello`; PERSONAJES; sin cara inventada de la persona real)
+Plantilla `styles/gen_pages_cortos.py` (estilos nuevos burbujas, holo, crt) + `styles/content_cortos_14dic.json`. Siguiente escena: 464.
