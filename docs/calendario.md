@@ -798,3 +798,9 @@ Plantilla `styles/gen_pages_cortos.py` (estilos nuevos lingotes, ambar, ajedrez)
 - 14 dic 13:00 BCE y Banco de Inglaterra (17 dic) y Banco de Japón (18 dic); son expectativas, no decisiones (v392, escena 462, carátula `pregunta`; NOTICIA)
 - 14 dic 20:00 Ronald Read, el conserje de ≈ US$ 8 M (v393, escena 463, carátula `sello`; PERSONAJES; sin cara inventada de la persona real)
 Plantilla `styles/gen_pages_cortos.py` (estilos nuevos burbujas, holo, crt) + `styles/content_cortos_14dic.json`. Siguiente escena: 464.
+
+## 15 dic (escenas 464–466, estilos 23, 9, 27; 3 reels de 30 s)
+- 15 dic 9:30 Banco de Corea compra 350 kg de oro local, primera compra en 13 años (v394, escena 464, carátula `objeto`; ORO CURIOSO; noticia confirmada del 14 dic)
+- 15 dic 13:00 Gregor MacGregor y los bonos del país inventado Poyais, 1822 (v395, escena 465, carátula `sello`; MERCADOS RAROS)
+- 15 dic 20:00 Algoritmo "Gravy" de Athena Capital y multa de la SEC, 2014 (v396, escena 466, carátula `cifra`; ROBOTS Y EA; bloque central con foto y zoom, sin clip Hailuo por saldo)
+Plantilla `styles/gen_pages_cortos.py` (estilos nuevos mapa, billete, reloj) + `styles/content_cortos_15dic.json`. Siguiente escena: 467.

@@ -1,0 +1,278 @@
+[
+ {
+  "name": "CoreaOro",
+  "page": "v394_mapa_corea_compra_oro_14dic2026",
+  "style": "mapa",
+  "acc": "#ffd45c",
+  "bpm": 108,
+  "prog": [
+   [
+    40,
+    "m"
+   ],
+   [
+    36,
+    "M"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    38,
+    "m"
+   ]
+  ],
+  "hook": [
+   "COREA VUELVE",
+   "A COMPRAR ORO",
+   "TRAS 13 AÑOS"
+  ],
+  "blocks": [
+   {
+    "h": "SEÚL, 14 DIC 2026",
+    "big": "350 kg",
+    "sub": "de oro comprado",
+    "cards": [
+     "Primera compra en 13 años",
+     "Ahora tiene 104,75 toneladas",
+     "Fuente: JoongAng Daily"
+    ]
+   },
+   {
+    "h": "¿DE DÓNDE SALE?",
+    "big": "LOCAL",
+    "sub": "oro producido en Corea",
+    "cards": [
+     "De LS MnM y Korea Zinc",
+     "Se paga en wones",
+     "Oro que iba a exportarse"
+    ]
+   },
+   {
+    "h": "EL CONTEXTO",
+    "big": "−33 %",
+    "sub": "oro vs. su récord de enero",
+    "cards": [
+     "≈ US$ 3.700 la onza el 14 dic",
+     "El oro era ≈1,1 % de sus reservas",
+     "Planea seguir comprando"
+    ]
+   }
+  ],
+  "lesson": [
+   "UNA NOTICIA",
+   "NO ES SEÑAL"
+  ],
+  "subs": [
+   [
+    "Corea vuelve a comprar oro.",
+    "Corea vuelve a comprar oro."
+   ],
+   [
+    "Su banco central compró 350 kg de oro, algo que no hacía hace 13 años.",
+    "Su banco central compró trescientos cincuenta kilos de oro, algo que no hacía hace trece años."
+   ],
+   [
+    "Lo compra a productores coreanos y lo paga en wones, sin tocar sus dólares.",
+    "Lo compra a productores coreanos y lo paga en wones, sin tocar sus dólares."
+   ],
+   [
+    "Y compra con el oro cerca de 33 % bajo su récord.",
+    "Y compra con el oro un treinta y tres por ciento bajo su récord."
+   ],
+   [
+    "Para tu robot: noticia no es señal.",
+    "Para tu robot: noticia no es señal."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "Poyais",
+  "page": "v395_billete_poyais_macgregor_1822",
+  "style": "billete",
+  "acc": "#c89b2c",
+  "bpm": 100,
+  "prog": [
+   [
+    38,
+    "m"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    36,
+    "M"
+   ],
+   [
+    41,
+    "m"
+   ]
+  ],
+  "hook": [
+   "VENDIÓ BONOS",
+   "DE UN PAÍS",
+   "INVENTADO"
+  ],
+  "blocks": [
+   {
+    "h": "LONDRES, 1822",
+    "big": "£200.000",
+    "sub": "en bonos de «Poyais»",
+    "cards": [
+     "Pagaban 6 % al año",
+     "Vendía también tierras",
+     "Gregor MacGregor, escocés"
+    ]
+   },
+   {
+    "h": "EL VIAJE",
+    "big": "≈ 250",
+    "sub": "colonos zarparon",
+    "cards": [
+     "Esperaban una capital",
+     "Hallaron selva en Centroamérica",
+     "Fuente: History.com"
+    ]
+   },
+   {
+    "h": "EL FINAL",
+    "big": "150+",
+    "sub": "colonos murieron",
+    "cards": [
+     "Las cifras varían según la fuente",
+     "Nunca fue condenado",
+     "Murió en Caracas en 1845"
+    ]
+   }
+  ],
+  "lesson": [
+   "VERIFICA",
+   "ANTES DE PAGAR"
+  ],
+  "subs": [
+   [
+    "Vendió un país inventado.",
+    "Vendió un país inventado."
+   ],
+   [
+    "En 1822, Gregor MacGregor vendió en Londres bonos de Poyais: £200.000.",
+    "En mil ochocientos veintidós, Gregor MacGregor vendió en Londres bonos de Poyais."
+   ],
+   [
+    "Unos 250 colonos viajaron buscando una capital. Encontraron selva.",
+    "Unos doscientos cincuenta colonos viajaron buscando una capital. Encontraron selva."
+   ],
+   [
+    "Murieron más de 150. Él nunca fue condenado.",
+    "Murieron más de ciento cincuenta. Él nunca fue condenado."
+   ],
+   [
+    "Para tu robot: verifica antes de pagar.",
+    "Para tu robot: verifica antes de pagar."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "Gravy",
+  "page": "v396_reloj_athena_gravy_sec_2014",
+  "style": "reloj",
+  "acc": "#ff5a4f",
+  "bpm": 116,
+  "prog": [
+   [
+    36,
+    "m"
+   ],
+   [
+    36,
+    "m"
+   ],
+   [
+    41,
+    "m"
+   ],
+   [
+    43,
+    "M"
+   ]
+  ],
+  "hook": [
+   "SU ROBOT",
+   "ACTUABA EN",
+   "2 SEGUNDOS"
+  ],
+  "blocks": [
+   {
+    "h": "NUEVA YORK, 2009",
+    "big": "2 s",
+    "sub": "antes del cierre",
+    "cards": [
+     "Firma: Athena Capital",
+     "Algoritmo llamado «Gravy»",
+     "De junio a diciembre de 2009"
+    ]
+   },
+   {
+    "h": "¿QUÉ HACÍA?",
+    "big": "+70 %",
+    "sub": "del volumen en esos segundos",
+    "cards": [
+     "Miles de acciones del Nasdaq",
+     "Empujaba el precio de cierre",
+     "Lo llamaban «dominar el juego»"
+    ]
+   },
+   {
+    "h": "LA SEC, 2014",
+    "big": "US$ 1 M",
+    "sub": "de multa",
+    "cards": [
+     "Primer caso así contra HFT",
+     "Pagó sin admitir ni negar",
+     "Fuente: SEC 2014-229"
+    ]
+   }
+  ],
+  "lesson": [
+   "AUTOMÁTICO",
+   "NO ES LEGAL"
+  ],
+  "subs": [
+   [
+    "Este robot actuaba en 2 segundos.",
+    "Este robot actuaba en dos segundos."
+   ],
+   [
+    "La firma Athena usaba el algoritmo «Gravy» justo antes del cierre de la bolsa.",
+    "La firma Athena usaba un algoritmo llamado Gravy, justo antes del cierre de la bolsa."
+   ],
+   [
+    "En esos segundos era más del 70 % del volumen y empujaba precios.",
+    "En esos segundos era más del setenta por ciento del volumen, y empujaba precios."
+   ],
+   [
+    "La SEC la multó en 2014 con US$ 1 M. No admitió ni negó.",
+    "La SEC la multó con un millón de dólares. La firma no admitió ni negó."
+   ],
+   [
+    "Para tu robot: automático no significa legal.",
+    "Para tu robot: automático no significa legal."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ }
+]
