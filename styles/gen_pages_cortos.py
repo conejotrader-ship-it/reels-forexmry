@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Plantilla corta de 30 s con varios estilos. Uso: python3 gen_pages_cortos.py <content.json> (lista de specs).
-Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano | lingotes | ambar | ajedrez | burbujas | holo | crt | mapa | billete (tono claro) | reloj (fondo, colores y paneles distintos por video).
+Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano | lingotes | ambar | ajedrez | burbujas | holo | crt | mapa | billete (tono claro) | reloj | expediente (tono claro) | montana | glitch (fondo, colores y paneles distintos por video).
 Tiempos: gancho 0-3, bloques 3-10, 10-17, 17-24, lección 24-27, tarjeta del robot 27-30."""
 import sys, json, os
 def build(c):
@@ -82,6 +82,16 @@ if(STYLE=='billete'){C.splice(0,4,'#7a1f16','#14503a','#6b4a00','#10271c');ST.c=
 if(STYLE=='reloj'){C.splice(0,4,'#ff5a4f','#ffd45c','#8fd3ff','#ffffff');ST.c=C;
   ST.bg=t=>{ctx.fillStyle='#0c0d12';ctx.fillRect(0,0,W,H);ctx.save();ctx.translate(540,640);ctx.strokeStyle='rgba(255,255,255,.22)';for(let i=0;i<60;i++){const a=i*Math.PI/30;ctx.lineWidth=i%5?4:12;ctx.beginPath();ctx.moveTo(Math.sin(a)*(i%5?490:450),-Math.cos(a)*(i%5?490:450));ctx.lineTo(Math.sin(a)*520,-Math.cos(a)*520);ctx.stroke()}const a=t*Math.PI/30*4;ctx.fillStyle='rgba(255,90,79,.14)';ctx.beginPath();ctx.moveTo(0,0);ctx.arc(0,0,440,-Math.PI/2,-Math.PI/2+(a%(Math.PI*2)));ctx.fill();ctx.strokeStyle='rgba(255,90,79,.75)';ctx.lineWidth=10;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(Math.sin(a)*430,-Math.cos(a)*430);ctx.stroke();ctx.restore()};
   ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(20,21,30,.95)';RR(x,y,w,h,70);ctx.fill();ctx.lineWidth=6;ctx.strokeStyle=col;ctx.stroke();ctx.restore()}}
+if(STYLE=='expediente'){C.splice(0,4,'#8f1d12','#1f3f63','#5c4300','#1b140b');ST.c=C;INK='#1b140b';INKS='rgba(240,226,190,.95)';Object.assign(ST,{txt:INK,mu:'#4d4232',lt:INK});
+  ST.bg=t=>{ctx.fillStyle='#d9c393';ctx.fillRect(0,0,W,H);for(let i=0;i<5;i++){const y=120+i*400+18*Math.sin(t*1.3+i);ctx.save();ctx.translate(540,y);ctx.rotate(.03*Math.sin(t*.8+i*2));ctx.fillStyle='rgba(247,238,212,.75)';ctx.fillRect(-500,0,1000,360);ctx.fillStyle='rgba(60,45,20,.12)';for(let k=0;k<7;k++)ctx.fillRect(-440,50+k*42,880-((k*97+i*53)%300),10);ctx.restore()}ctx.save();ctx.translate(850,1180);ctx.rotate(-.3+.04*Math.sin(t*2));ctx.strokeStyle='rgba(143,29,18,.35)';ctx.lineWidth=14;ctx.beginPath();ctx.arc(0,0,190,0,7);ctx.stroke();ctx.lineWidth=5;ctx.beginPath();ctx.arc(0,0,155,0,7);ctx.stroke();ctx.restore()};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(252,246,228,.97)';ctx.fillRect(x,y,w,h);ctx.strokeStyle='#6b552a';ctx.lineWidth=4;ctx.strokeRect(x,y,w,h);ctx.fillStyle=col;ctx.fillRect(x+w-150,y-24,120,30);ctx.fillRect(x,y,16,h);ctx.restore()}}
+if(STYLE=='montana'){C.splice(0,4,'#ffcf3a','#6fe7ff','#ff5470','#ffffff');ST.c=C;
+  const Y=x=>1010+210*Math.sin(x/170)+110*Math.sin(x/71+1);
+  ST.bg=t=>{const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0b0620');g.addColorStop(1,'#2b0b2e');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);const o=t*190;ctx.save();ctx.strokeStyle='rgba(255,255,255,.14)';ctx.lineWidth=4;for(let x=-(o%110);x<W+110;x+=110){ctx.beginPath();ctx.moveTo(x,Y(x+o));ctx.lineTo(x,H);ctx.stroke()}ctx.strokeStyle='#ff5470';ctx.lineWidth=10;for(const d of [0,38]){ctx.beginPath();for(let x=0;x<=W;x+=12){const y=Y(x+o)+d;x?ctx.lineTo(x,y):ctx.moveTo(x,y)}ctx.stroke()}for(let k=0;k<4;k++){const x=260+k*120,y=Y(x+o),a=Math.atan2(Y(x+o+8)-y,8);ctx.save();ctx.translate(x,y);ctx.rotate(a);ctx.fillStyle=k&1?'#6fe7ff':'#ffcf3a';RR(-50,-72,100,66,20);ctx.fill();ctx.restore()}ctx.restore()};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(18,7,32,.93)';RR(x,y,w,h,34);ctx.fill();ctx.lineWidth=6;ctx.strokeStyle=col;ctx.stroke();ctx.restore()}}
+if(STYLE=='glitch'){C.splice(0,4,'#fcee0a','#00f0ff','#ff2a6d','#ffffff');ST.c=C;
+  ST.bg=t=>{ctx.fillStyle='#07030f';ctx.fillRect(0,0,W,H);const R=rng(1+Math.floor(t*8));for(let i=0;i<26;i++){ctx.fillStyle=['rgba(255,42,109,.20)','rgba(0,240,255,.17)','rgba(252,238,10,.10)'][i%3];ctx.fillRect(R()*W-200,R()*H,200+R()*800,8+R()*70)}for(let y=0;y<H;y+=10)line(0,y,W,y,'rgba(0,0,0,.4)',3);ctx.fillStyle='rgba(0,240,255,.10)';ctx.fillRect(0,(t*700)%H,W,70)};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(255,42,109,.55)';ctx.fillRect(x-10,y+8,w,h);ctx.fillStyle='rgba(0,240,255,.55)';ctx.fillRect(x+10,y-8,w,h);ctx.fillStyle='rgba(8,3,16,.96)';ctx.fillRect(x,y,w,h);ctx.fillStyle=col;ctx.fillRect(x,y,w,10);ctx.restore()}}
 if(ST.cardTxt){const _card=card;card=(t,a,y,h,col,l1,l2,sz)=>{const o=ST.txt;ST.txt=ST.cardTxt;_card(t,a,y,h,col,l1,l2,sz);ST.txt=o}}
 function cover(){ST.bg(3)}
 function draw(t){ST.bg(t);for(const [a,b,fn] of [[0,3.1,h0],[3.1,10.05,blk(0,3.2)],[10.05,17.05,blk(1,10.15)],[17.05,24.05,blk(2,17.15)],[24.05,27.4,les]]){let al=fade(t,a,b);if(a==0&&t<.3)al=1;if(al>0)fn(t,al)}}

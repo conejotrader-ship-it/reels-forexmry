@@ -1,0 +1,44 @@
+[
+{"name":"DobleAguila","page":"v397_expediente_double_eagle_1933","style":"expediente","acc":"#8f1d12","bpm":104,"prog":[[38,"m"],[43,"M"],[36,"M"],[41,"m"]],
+"hook":["UNA MONEDA","DE $20 VALE","$18,9 MILLONES"],
+"blocks":[
+{"h":"EE. UU., 1933","big":"445.500","sub":"monedas de oro de US$ 20","cards":["Nunca se emitieron","La orden: fundirlas","Dos fueron al Smithsonian"]},
+{"h":"EL ROBO","big":"≈ 20","sub":"monedas escaparon","cards":["El Servicio Secreto investigó","Una llegó al rey Faruk","1996: operación encubierta"]},
+{"h":"NUEVA YORK, 2021","big":"US$ 18,9 M","sub":"por una sola moneda","cards":["Subasta de Sotheby's","En 2002 se pagaron US$ 7,59 M","La única de un particular"]}],
+"lesson":["LA ESCASEZ","MUEVE EL PRECIO"],
+"subs":[
+["Veinte dólares que valen 19 millones.","Veinte dólares que valen diecinueve millones."],
+["En 1933, EE. UU. acuñó estas monedas de oro y después mandó fundirlas.","En mil novecientos treinta y tres, Estados Unidos acuñó estas monedas y después mandó fundirlas."],
+["Unas 20 fueron robadas, y el Servicio Secreto las persiguió por años.","Unas veinte fueron robadas, y el Servicio Secreto las persiguió por años."],
+["Solo una puede ser de un particular. En 2021 pagaron US$ 18,9 M por ella.","Solo una puede ser de un particular. Por ella pagaron casi diecinueve millones."],
+["Para tu robot: la escasez mueve el precio.","Para tu robot: la escasez mueve el precio."],
+["Robot Trust Gold Mr. Y. Link en bio.","Robot Trust Gold, Míster Y. Link en bio."]]},
+{"name":"BitcoinBajo45","page":"v398_montana_bitcoin_bajo_45000_15dic2026","style":"montana","acc":"#ffcf3a","bpm":114,"prog":[[36,"m"],[41,"m"],[43,"M"],[38,"m"]],
+"hook":["BITCOIN","−64 %","DESDE SU RÉCORD"],
+"blocks":[
+{"h":"MARTES 15 DIC 2026","big":"US$ 43.600","sub":"mínimo del día, aprox.","cards":["Récord: US$ 126.080","6 de octubre de 2025","Peor nivel desde el 6 de dic"]},
+{"h":"EN 24 HORAS","big":"≈ US$ 742 M","sub":"en futuros liquidados","cards":["Posiciones apalancadas","Cerradas a la fuerza","Fuente: CoinDesk"]},
+{"h":"¿POR QUÉ?","big":"VARIAS","sub":"causas posibles","cards":["La Fed subió tasas 0,25","Dólar fuerte: DXY tocó 106","Ventas en tecnológicas"]}],
+"lesson":["CUIDADO CON","EL APALANCAMIENTO"],
+"subs":[
+["Bitcoin perdió casi dos tercios.","Bitcoin perdió casi dos tercios."],
+["Llegó a valer US$ 126.000. Este martes bajó hasta unos 43.600.","Llegó a valer ciento veintiséis mil dólares. Este martes bajó hasta unos cuarenta y tres mil."],
+["En un día se liquidaron unos US$ 742 M en apuestas con dinero prestado.","En un día se liquidaron unos setecientos cuarenta millones en apuestas con dinero prestado."],
+["No hay una sola causa: tasas más altas, dólar fuerte y caída de tecnológicas.","No hay una sola causa: tasas más altas, dólar fuerte y caída de las tecnológicas."],
+["Para tu robot: cuidado con el apalancamiento.","Para tu robot: cuidado con el apalancamiento."],
+["Robot Trust Gold Mr. Y. Link en bio.","Robot Trust Gold, Míster Y. Link en bio."]]},
+{"name":"AxaRosenberg","page":"v399_glitch_axa_rosenberg_error_codigo","style":"glitch","acc":"#fcee0a","bpm":118,"prog":[[40,"m"],[36,"M"],[43,"M"],[38,"m"]],
+"hook":["UN ERROR","DE CÓDIGO","−$217 MILLONES"],
+"blocks":[
+{"h":"ABRIL DE 2007","big":"1 ERROR","sub":"en el código del modelo","cards":["AXA Rosenberg, inversión cuantitativa","Apagó parte del control de riesgo","Fuente: SEC 2011-37"]},
+{"h":"EL SILENCIO","big":"10 MESES","sub":"sin avisar a los clientes","cards":["Directivos lo supieron: jun 2009","Pidieron no contarlo","Clientes avisados: abr 2010"]},
+{"h":"LA SEC, 2011","big":"US$ 242 M","sub":"costó el acuerdo","cards":["US$ 217 M a los clientes","US$ 25 M de multa","Sin admitir ni negar"]}],
+"lesson":["AUDITA SU","CONTROL DE RIESGO"],
+"subs":[
+["Un error de código costó 217 millones.","Un error de código costó doscientos diecisiete millones."],
+["En 2007, un error apagó parte del control de riesgo del robot inversor de AXA Rosenberg.","En dos mil siete, un error apagó parte del control de riesgo del robot inversor de AXA Rosenberg."],
+["Los directivos lo supieron en 2009. Sus clientes, unos diez meses después.","Los directivos lo supieron en dos mil nueve. Sus clientes, unos diez meses después."],
+["Devolvieron US$ 217 M y pagaron 25 M de multa, sin admitir ni negar.","Devolvieron doscientos diecisiete millones y pagaron veinticinco de multa, sin admitir ni negar."],
+["Para tu robot: audita su control de riesgo.","Para tu robot: audita su control de riesgo."],
+["Robot Trust Gold Mr. Y. Link en bio.","Robot Trust Gold, Míster Y. Link en bio."]]}
+]

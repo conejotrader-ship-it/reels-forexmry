@@ -804,3 +804,9 @@ Plantilla `styles/gen_pages_cortos.py` (estilos nuevos burbujas, holo, crt) + `s
 - 15 dic 13:00 Gregor MacGregor y los bonos del país inventado Poyais, 1822 (v395, escena 465, carátula `sello`; MERCADOS RAROS)
 - 15 dic 20:00 Algoritmo "Gravy" de Athena Capital y multa de la SEC, 2014 (v396, escena 466, carátula `cifra`; ROBOTS Y EA; bloque central con foto y zoom, sin clip Hailuo por saldo)
 Plantilla `styles/gen_pages_cortos.py` (estilos nuevos mapa, billete, reloj) + `styles/content_cortos_15dic.json`. Siguiente escena: 467.
+
+## 16 dic (escenas 467–469, estilos 28, 43, 40; 3 reels de 30 s)
+- 16 dic 9:30 Double Eagle de 1933: moneda de US$ 20 vendida en US$ 18,9 M en 2021 (v397, escena 467, carátula `objeto`; ORO CURIOSO; tono claro)
+- 16 dic 13:00 Bitcoin por debajo de US$ 45.000 el 15 dic, ≈ −64 % desde su récord (v398, escena 468, carátula `grafico`; NOTICIA; causas presentadas como posibles; liquidaciones según CoinDesk)
+- 16 dic 20:00 AXA Rosenberg: error de código en el modelo de riesgo, US$ 217 M a clientes y US$ 25 M de multa, SEC 2011 (v399, escena 469, carátula `cifra`; ROBOTS Y EA)
+Plantilla `styles/gen_pages_cortos.py` (estilos nuevos expediente, montana, glitch) + `styles/content_cortos_16dic.json`. Kling 4.0 Flash con foto inicial necesita `"mode":"image-to-video"` (por defecto es text-to-video y rechaza `start_image`). Los mp3 de ElevenLabs y los resultados de Higgsfield se pueden bajar con curl directamente desde sus URL de resultado. Siguiente escena: 470.
