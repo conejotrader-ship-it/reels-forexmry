@@ -810,3 +810,9 @@ Plantilla `styles/gen_pages_cortos.py` (estilos nuevos mapa, billete, reloj) + `
 - 16 dic 13:00 Bitcoin por debajo de US$ 45.000 el 15 dic, ≈ −64 % desde su récord (v398, escena 468, carátula `grafico`; NOTICIA; causas presentadas como posibles; liquidaciones según CoinDesk)
 - 16 dic 20:00 AXA Rosenberg: error de código en el modelo de riesgo, US$ 217 M a clientes y US$ 25 M de multa, SEC 2011 (v399, escena 469, carátula `cifra`; ROBOTS Y EA)
 Plantilla `styles/gen_pages_cortos.py` (estilos nuevos expediente, montana, glitch) + `styles/content_cortos_16dic.json`. Kling 4.0 Flash con foto inicial necesita `"mode":"image-to-video"` (por defecto es text-to-video y rechaza `start_image`). Los mp3 de ElevenLabs y los resultados de Higgsfield se pueden bajar con curl directamente desde sus URL de resultado. Siguiente escena: 470.
+
+## 17 dic (escenas 470–472, estilos 47, 22, 49; 3 reels de 30 s)
+- 17 dic 9:30 Clarence Saunders y el acorralamiento de Piggly Wiggly, 1923 (v400, escena 470, carátula `sello`; MERCADOS RAROS; cifras de Global Financial Data; la pérdida total varía según la fuente y no se usó)
+- 17 dic 13:00 Oro ≈ US$ 3.650 el 16 dic, ≈ −35 % desde su récord de ≈ US$ 5.589 (v401, escena 471, carátula `grafico`; NOTICIA; cierre aproximado)
+- 17 dic 20:00 Flash crash de ether en GDAX, 21 jun 2017: ≈ US$ 320 → US$ 0,10 y ≈ 800 stops y liquidaciones (v402, escena 472, carátula `antes_despues`; ROBOTS Y EA)
+Plantilla `styles/gen_pages_cortos.py` (estilos nuevos calor, camara, noticiero) + `styles/content_cortos_17dic.json`. Siguiente escena: 473.

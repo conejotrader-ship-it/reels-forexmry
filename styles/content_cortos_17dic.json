@@ -1,0 +1,278 @@
+[
+ {
+  "name": "PigglyWiggly",
+  "page": "v400_calor_piggly_wiggly_1923",
+  "style": "calor",
+  "acc": "#ffb347",
+  "bpm": 108,
+  "prog": [
+   [
+    38,
+    "m"
+   ],
+   [
+    41,
+    "M"
+   ],
+   [
+    36,
+    "M"
+   ],
+   [
+    43,
+    "m"
+   ]
+  ],
+  "hook": [
+   "QUISO ATRAPAR",
+   "A WALL STREET",
+   "Y QUEBRÓ"
+  ],
+  "blocks": [
+   {
+    "h": "MEMPHIS, 1922",
+    "big": "US$ 10 M",
+    "sub": "pidió prestados",
+    "cards": [
+     "Dueño de Piggly Wiggly",
+     "Apostaban contra sus acciones",
+     "Decidió comprarlas casi todas"
+    ]
+   },
+   {
+    "h": "20 DE MARZO DE 1923",
+    "big": "75 → 124",
+    "sub": "dólares por acción en una mañana",
+    "cards": [
+     "Los bajistas, acorralados",
+     "Debían acciones que tenía él",
+     "Fuente: Global Financial Data"
+    ]
+   },
+   {
+    "h": "EL GIRO",
+    "big": "SUSPENDIDA",
+    "sub": "la Bolsa frenó la acción",
+    "cards": [
+     "Dio días extra a los bajistas",
+     "Él no pudo pagar su deuda",
+     "Terminó en bancarrota"
+    ]
+   }
+  ],
+  "lesson": [
+   "TENER RAZÓN",
+   "NO ES TENER CAJA"
+  ],
+  "subs": [
+   [
+    "Quiso atrapar a Wall Street y quebró.",
+    "Quiso atrapar a Wall Street y quebró."
+   ],
+   [
+    "Clarence Saunders pidió US$ 10 M para comprar casi todas las acciones de su supermercado.",
+    "Clarence Saunders pidió US$ 10 M para comprar casi todas las acciones de su supermercado."
+   ],
+   [
+    "Quienes apostaban en contra quedaron atrapados: la acción llegó a US$ 124.",
+    "Quienes apostaban en contra quedaron atrapados: la acción llegó a US$ 124."
+   ],
+   [
+    "Pero la Bolsa frenó todo. Les dio tiempo, y él no pudo pagar su deuda.",
+    "Pero la Bolsa frenó todo. Les dio tiempo, y él no pudo pagar su deuda."
+   ],
+   [
+    "Para tu robot: tener razón no es tener caja.",
+    "Para tu robot: tener razón no es tener caja."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "OroMenos35",
+  "page": "v401_noticiero_oro_menos35_16dic2026",
+  "style": "noticiero",
+  "acc": "#ffd45c",
+  "bpm": 112,
+  "prog": [
+   [
+    36,
+    "m"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    41,
+    "m"
+   ],
+   [
+    38,
+    "m"
+   ]
+  ],
+  "hook": [
+   "EL ORO",
+   "PERDIÓ 35 %",
+   "DESDE SU RÉCORD"
+  ],
+  "blocks": [
+   {
+    "h": "FIN DE ENERO DE 2026",
+    "big": "US$ 5.589",
+    "sub": "por onza: su récord",
+    "cards": [
+     "Tensiones geopolíticas",
+     "Dólar débil",
+     "Fuente: CBS News"
+    ]
+   },
+   {
+    "h": "MIÉRCOLES 16 DIC",
+    "big": "≈ US$ 3.650",
+    "sub": "por onza, ≈ −35 % del récord",
+    "cards": [
+     "Cayó ≈ 1,3 % en el día",
+     "Cierre aproximado",
+     "Fuente: BabyPips"
+    ]
+   },
+   {
+    "h": "¿QUÉ LE PESA?",
+    "big": "DXY 106,6",
+    "sub": "dólar en máximo de 21 meses",
+    "cards": [
+     "La Fed subió tasas el 9 dic",
+     "Suben los rendimientos",
+     "El oro no paga intereses"
+    ]
+   }
+  ],
+  "lesson": [
+   "NINGÚN REFUGIO",
+   "SUBE SIEMPRE"
+  ],
+  "subs": [
+   [
+    "El oro perdió más de un tercio.",
+    "El oro perdió más de un tercio."
+   ],
+   [
+    "En enero marcó su récord: casi US$ 5.600 la onza.",
+    "En enero marcó su récord: casi US$ 5.600 la onza."
+   ],
+   [
+    "Este miércoles cerró cerca de US$ 3.650.",
+    "Este miércoles cerró cerca de US$ 3.650."
+   ],
+   [
+    "Pesan un dólar muy fuerte y tasas más altas: el oro no paga intereses.",
+    "Pesan un dólar muy fuerte y tasas más altas: el oro no paga intereses."
+   ],
+   [
+    "Para tu robot: ningún refugio sube siempre.",
+    "Para tu robot: ningún refugio sube siempre."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ },
+ {
+  "name": "EtherDiezCentavos",
+  "page": "v402_camara_ether_10_centavos_gdax_2017",
+  "style": "camara",
+  "acc": "#b388ff",
+  "bpm": 118,
+  "prog": [
+   [
+    40,
+    "m"
+   ],
+   [
+    38,
+    "m"
+   ],
+   [
+    43,
+    "M"
+   ],
+   [
+    36,
+    "M"
+   ]
+  ],
+  "hook": [
+   "DE $320",
+   "A 10 CENTAVOS",
+   "EN SEGUNDOS"
+  ],
+  "blocks": [
+   {
+    "h": "21 DE JUNIO DE 2017",
+    "big": "US$ 0,10",
+    "sub": "el ether, en el exchange GDAX",
+    "cards": [
+     "Valía unos US$ 320",
+     "Entró una venta millonaria",
+     "El precio se desplomó"
+    ]
+   },
+   {
+    "h": "LA CASCADA",
+    "big": "≈ 800",
+    "sub": "stops y liquidaciones automáticas",
+    "cards": [
+     "Cada stop vendió",
+     "Cada venta bajó el precio",
+     "Y activó el siguiente"
+    ]
+   },
+   {
+    "h": "¿Y EL DINERO?",
+    "big": "COMPENSADOS",
+    "sub": "con fondos de Coinbase",
+    "cards": [
+     "Stops y margin calls afectados",
+     "No deshizo las operaciones",
+     "Fuentes: TechCrunch, Fortune"
+    ]
+   }
+  ],
+  "lesson": [
+   "UN STOP NO",
+   "GARANTIZA PRECIO"
+  ],
+  "subs": [
+   [
+    "De unos US$ 300 a 10 centavos.",
+    "De unos US$ 300 a 10 centavos."
+   ],
+   [
+    "En 2017, alguien lanzó una venta millonaria de ether en el exchange de Coinbase.",
+    "En 2017, alguien lanzó una venta millonaria de ether en el exchange de Coinbase."
+   ],
+   [
+    "Saltaron unos 800 stops y liquidaciones. Cada venta activaba la siguiente.",
+    "Saltaron unos 800 stops y liquidaciones. Cada venta activaba la siguiente."
+   ],
+   [
+    "Muchos fueron vendidos sin tocar nada. Después, Coinbase los compensó con su propio dinero.",
+    "Muchos fueron vendidos sin tocar nada. Después, Coinbase los compensó con su propio dinero."
+   ],
+   [
+    "Para tu robot: un stop no garantiza el precio.",
+    "Para tu robot: un stop no garantiza el precio."
+   ],
+   [
+    "Robot Trust Gold Mr. Y. Link en bio.",
+    "Robot Trust Gold, Míster Y. Link en bio."
+   ]
+  ]
+ }
+]

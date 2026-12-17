@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Plantilla corta de 30 s con varios estilos. Uso: python3 gen_pages_cortos.py <content.json> (lista de specs).
-Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano | lingotes | ambar | ajedrez | burbujas | holo | crt | mapa | billete (tono claro) | reloj | expediente (tono claro) | montana | glitch (fondo, colores y paneles distintos por video).
+Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano | lingotes | ambar | ajedrez | burbujas | holo | crt | mapa | billete (tono claro) | reloj | expediente (tono claro) | montana | glitch | calor | camara | noticiero (fondo, colores y paneles distintos por video).
 Tiempos: gancho 0-3, bloques 3-10, 10-17, 17-24, lección 24-27, tarjeta del robot 27-30."""
 import sys, json, os
 def build(c):
@@ -92,6 +92,16 @@ if(STYLE=='montana'){C.splice(0,4,'#ffcf3a','#6fe7ff','#ff5470','#ffffff');ST.c=
 if(STYLE=='glitch'){C.splice(0,4,'#fcee0a','#00f0ff','#ff2a6d','#ffffff');ST.c=C;
   ST.bg=t=>{ctx.fillStyle='#07030f';ctx.fillRect(0,0,W,H);const R=rng(1+Math.floor(t*8));for(let i=0;i<26;i++){ctx.fillStyle=['rgba(255,42,109,.20)','rgba(0,240,255,.17)','rgba(252,238,10,.10)'][i%3];ctx.fillRect(R()*W-200,R()*H,200+R()*800,8+R()*70)}for(let y=0;y<H;y+=10)line(0,y,W,y,'rgba(0,0,0,.4)',3);ctx.fillStyle='rgba(0,240,255,.10)';ctx.fillRect(0,(t*700)%H,W,70)};
   ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(255,42,109,.55)';ctx.fillRect(x-10,y+8,w,h);ctx.fillStyle='rgba(0,240,255,.55)';ctx.fillRect(x+10,y-8,w,h);ctx.fillStyle='rgba(8,3,16,.96)';ctx.fillRect(x,y,w,h);ctx.fillStyle=col;ctx.fillRect(x,y,w,10);ctx.restore()}}
+if(STYLE=='calor'){C.splice(0,4,'#ffb347','#7fe0ff','#ff6b5e','#ffffff');ST.c=C;
+  ST.bg=t=>{ctx.fillStyle='#14100e';ctx.fillRect(0,0,W,H);const s=120;for(let j=0;j<16;j++)for(let i=0;i<9;i++){const v=.5+.5*Math.sin(i*1.7+j*2.3+t*1.4)*Math.cos(j*.9-i*.6+t*.8);ctx.fillStyle=`hsla(${8+v*38},85%,${18+v*24}%,${.22+v*.3})`;ctx.fillRect(i*s+5,j*s+5,s-10,s-10)}};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(20,13,10,.94)';RR(x,y,w,h,20);ctx.fill();ctx.lineWidth=5;ctx.strokeStyle=col;ctx.stroke();for(let k=0;k<5;k++){ctx.fillStyle=`hsl(${8+k*9},85%,${30+k*6}%)`;ctx.fillRect(x+16,y+16+k*(h-32)/5,16,(h-32)/5)}ctx.restore()}}
+if(STYLE=='camara'){C.splice(0,4,'#b388ff','#54f2c2','#ff5c8a','#ffffff');ST.c=C;
+  const Y=x=>260*Math.sin(x/190)+120*Math.sin(x/67+2);
+  ST.bg=t=>{ctx.fillStyle='#070914';ctx.fillRect(0,0,W,H);const o=t*230;ctx.save();for(let y=-(o%160);y<H+160;y+=160)line(0,y,W,y,'rgba(179,136,255,.12)',2);for(let x=60;x<W;x+=160)line(x,0,x,H,'rgba(179,136,255,.08)',2);for(let k=0;k<17;k++){const y=k*140-(o%140),v=y+o,x=540+Y(v),x2=540+Y(v+140),up=x2>x;ctx.fillStyle=up?'rgba(84,242,194,.42)':'rgba(255,92,138,.42)';ctx.fillRect(Math.min(x,x2),y+32,Math.abs(x2-x)+22,76);ctx.fillRect(Math.min(x,x2)-70,y+66,Math.abs(x2-x)+160,8)}ctx.restore()};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(9,10,26,.94)';RR(x,y,w,h,28);ctx.fill();ctx.shadowColor=col;ctx.shadowBlur=20;ctx.lineWidth=4;ctx.strokeStyle=col;ctx.stroke();ctx.restore()}}
+if(STYLE=='noticiero'){C.splice(0,4,'#ffd45c','#8fd8ff','#ff4d4d','#ffffff');ST.c=C;
+  ST.bg=t=>{const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,'#08142e');g.addColorStop(1,'#2a0710');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.save();for(let k=-4;k<10;k++){ctx.fillStyle='rgba(255,255,255,.035)';ctx.beginPath();const x=k*240+(t*60)%240;ctx.moveTo(x,0);ctx.lineTo(x+110,0);ctx.lineTo(x-500,H);ctx.lineTo(x-610,H);ctx.fill()}ctx.fillStyle='#c9141e';ctx.fillRect(0,70,W,70);ctx.fillRect(0,1275,W,54);ctx.font='900 38px Inter';ctx.fillStyle='#fff';const s='XAU/USD   ▼   ORO   ···   DÓLAR   ▲   TASAS   ···   ';const w=ctx.measureText(s).width;for(let x=-((t*140)%w);x<W;x+=w)ctx.fillText(s,x,1315);ctx.globalAlpha=.6+.4*Math.sin(t*6);ctx.beginPath();ctx.arc(70,105,20,0,7);ctx.fill();ctx.restore()};
+  ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(6,12,30,.95)';ctx.fillRect(x,y,w,h);ctx.fillStyle='#c9141e';ctx.fillRect(x,y,22,h);ctx.fillStyle=col;ctx.fillRect(x+22,y+h-9,w-22,9);ctx.restore()}}
 if(ST.cardTxt){const _card=card;card=(t,a,y,h,col,l1,l2,sz)=>{const o=ST.txt;ST.txt=ST.cardTxt;_card(t,a,y,h,col,l1,l2,sz);ST.txt=o}}
 function cover(){ST.bg(3)}
 function draw(t){ST.bg(t);for(const [a,b,fn] of [[0,3.1,h0],[3.1,10.05,blk(0,3.2)],[10.05,17.05,blk(1,10.15)],[17.05,24.05,blk(2,17.15)],[24.05,27.4,les]]){let al=fade(t,a,b);if(a==0&&t<.3)al=1;if(al>0)fn(t,al)}}
