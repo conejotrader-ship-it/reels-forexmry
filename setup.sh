@@ -8,7 +8,8 @@ cp -r "$R"/audio/. /home/claude/audio/
 cp -r "$R"/three/. /home/claude/export/
 cp "$R"/scenes/*.json /home/claude/pixel/
 cp -r "$R"/styles/. /home/claude/styles/
-pip install --break-system-packages kokoro-onnx soundfile scipy numpy playwright
+mkdir -p /home/claude/cine && cp -r "$R"/cine/. /home/claude/cine/
+pip install --break-system-packages kokoro-onnx soundfile scipy numpy playwright pillow fonttools brotli
 (cd /home/claude/pixel && npm install)
 (cd /home/claude/export && npm install)
 (cd /home/claude/styles && npm install @fontsource/inter @fontsource/orbitron @fontsource/press-start-2p @fontsource/special-elite @fontsource/limelight @fontsource/poiret-one @fontsource/vt323)

@@ -3,12 +3,12 @@
 subtítulos palabra por palabra. Uso: python3 cine.py <spec.json> <salida.mp4> [--sheet hoja.jpg]
 Rutas del spec relativas a su carpeta. spec = {
  "dur": 43, "voice": "voz.mp3", "music": "musica.mp3", "music_db": -15,
- "words": [["Cien",0,0.4], ...]            tiempos de ElevenLabs (creative_get_flow_run_status -> media[].words)
+ "words": [["Cien",0,0.4], ...]            tiempos de ElevenLabs (creative_get_flow_run_status -> media[].words; vale también {text,start,end})
  "say":   [["dos mil diecisiete","2017"]]  reemplazos para el subtítulo
  "no_caps": [[38.7,43]]                    tramos sin subtítulos
  "shots": [{"t":0,"src":"v0.mp4","ss":0,"speed":1,"from":[1,.5,.5],"to":[1.1,.5,.5]}]  zoom, centro x, centro y (0-1)
  "big":   [{"t":0,"t1":4.3,"lines":[["100 KG",300,"#FFC83D"],["DE ORO",120,"#FFF"]],"y":330}]
- "end":   {"t":38.8,"lines":["¿DÓNDE LO","ESCONDERÍAS?"],"act":"COMÉNTALO"},
+ "end":   {"t":38.8,"robot":true} = tarjeta del Robot Trust Gold (1 de cada 4 reels), o pregunta: {"t":38.8,"lines":["¿DÓNDE LO","ESCONDERÍAS?"],"act":"COMÉNTALO"},
  "sfx":   [["boom.wav",0,-6]], "tag":"Recreación con IA"}"""
 import sys, os, json, re, subprocess, glob, tempfile
 import numpy as np
@@ -48,7 +48,7 @@ yy = np.linspace(0, 1, H)[:, None, None]
 SHADE = 1 - .38 * np.clip(1 - yy / .32, 0, 1) - .5 * np.clip((yy - .62) / .38, 0, 1)
 RG = np.random.default_rng(3); GR = [RG.normal(0, 5, (H // 2, W // 2)).astype(np.float32).repeat(2, 0).repeat(2, 1)[:, :, None] for _ in range(6)]
 # --- subtítulos ---
-WD = [list(w) for w in S['words']]; norm = lambda s: re.sub(r'[^\wáéíóúñü]', '', s.lower())
+WD = [[w['text'], w['start'], w['end']] if isinstance(w, dict) else list(w) for w in S['words']]; norm = lambda s: re.sub(r'[^\wáéíóúñü]', '', s.lower())
 for a, b in S.get('say', []):
     q = [norm(x) for x in a.split()]; i = 0
     while i <= len(WD) - len(q):
@@ -90,10 +90,20 @@ def big(im, t):
         a = min(1, k * 1.4) * al
         if a < 1: L.putalpha(L.split()[3].point(lambda v: int(v * a)))
         im.alpha_composite(L, (0, b.get('y', 250)))
+def ROBOT(c=[]):
+    if not c:
+        i = Image.open(os.path.join('/home/claude', 'styles/robot_trust_gold.png')).convert('RGBA'); i = i.crop(i.getchannel('A').getbbox()); k = min(800 / i.height, 760 / i.width); c.append(i.resize((int(i.width * k), int(i.height * k)), Image.LANCZOS))
+    return c[0]
 def end(im, t):
     e = S.get('end')
     if not e or t < e['t']: return
-    k = ease((t - e['t']) / .3); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L); y = e.get('y', 1130)
+    k = ease((t - e['t']) / .3); L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L); y = e.get('y', 1010)
+    if e.get('robot'):
+        rb = ROBOT(); L = Image.new('RGBA', (W, H), (6, 8, 14, 235)); g = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse([230, 260, 850, 1060], fill=(255, 200, 61, 95)); L.alpha_composite(g.filter(ImageFilter.GaussianBlur(120))); L.alpha_composite(rb, ((W - rb.width) // 2, 250)); d = ImageDraw.Draw(L)
+        for s, z, yy_, c in [('ROBOT', 60, 1130, '#FFF'), ('TRUST GOLD', 130, 1225, '#FFF'), ('MR. Y', 130, 1355, GOLD), ('www.trustgoldmry.com', 52, 1580, '#FFF'), ('@forexmry', 44, 1645, '#FFF')]: text(d, (W / 2, yy_), s, F(z), c, sw=3)
+        d.rounded_rectangle([W / 2 - 250, 1445, W / 2 + 250, 1535], 45, fill=GOLD); text(d, (W / 2, 1490), 'LINK EN BIO', F(50), '#111')
+        if k < 1: L.putalpha(L.split()[3].point(lambda v: int(v * k)))
+        im.alpha_composite(L); return
     sz = min([int(150 * 940 / max(940, F(150).getlength(s))) for s in e['lines']])
     for i, s in enumerate(e['lines']): text(d, (W / 2, y + i * sz * 1.08), s, F(sz), GOLD if i == len(e['lines']) - 1 else '#FFF', sw=4)
     y += len(e['lines']) * sz * 1.08 + 20; p = 1 + .03 * np.sin((t - e['t']) * 7); d.rounded_rectangle([W / 2 - 270 * p, y - 55 * p, W / 2 + 270 * p, y + 55 * p], 55, fill=GOLD); text(d, (W / 2, y), e.get('act', 'COMÉNTALO'), F(56), '#111')

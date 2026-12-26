@@ -872,9 +872,10 @@ Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_25dic.json` (gen
 Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_26dic.json` (generado por `styles/mk_content_26dic.py`). Sin clips Kling/Hailuo: saldo Higgsfield 0,86; fotos (2 gpt_image_2_6 y 2 Soul Cinematic gratis) con movimiento Ken Burns. Bre-X se descartó a mitad de producción: ya se hizo el 2 nov (escena 212); buscar repetidos con `grep -i` en este archivo Y en `videos/` antes de escribir el guion. Siguiente escena: 500.
 
 ## PLAN 2027 (decisión de Cristian, 25 dic 2026) — manda sobre las secciones anteriores
+- **ESTILO CINE (aprobado el 26 dic): motor `cine/cine.py`, instrucciones en `cine/README.md`, versión ligera ≈ 55 créditos.** Sustituye a `gen_pages_cortos.py` y a la rotación de estilos.
 - **Desde el 27 dic 2026: 1 reel al día, 10:00 Bogotá, centrado en ORO CURIOSO.** Prueba de 30 días (hasta el 25 ene 2027); evaluación el 26 ene.
 - **Cierre:** pregunta o "envíaselo" (campo `end` de `gen_pages_cortos.py`, sin `robot` en el spec de `render_anim.py`). La tarjeta del robot va en 1 de cada 4 reels.
-- **Duración en prueba:** días pares 30 s (3 bloques), impares 44 s (5 bloques). La plantilla calcula los tiempos según los bloques.
+- **Duración en prueba:** días pares ≈ 30 s, impares ≈ 43 s.
 - **Repetidos:** correr `python3 styles/ya_hecho.py "<nombre>" "<lugar>"` antes de escribir el guion (el 25 dic se repitieron Bre-X y Facebook/Nasdaq por no hacerlo).
 - **Miércoles:** segunda versión con otro gancho como TRIAL_REEL a las 18:00.
 - **Base para comparar (8–24 dic, 3 al día):** mediana ≈ 27–40 vistas, salto en 3 s ≈ 56–62 %, comentarios ≈ 0, ≈ 3 seguidores netos al día.
@@ -908,3 +909,4 @@ Cola de temas (ideas SIN verificar; comprobar cada dato con 2 fuentes; ninguno s
 
 ## 26 dic, estilo CINE (escena 500, 43 s, publicado a pedido de Cristian)
 - 26 dic ≈0:05 Moneda de oro de 100 kg robada en Berlín, 27 mar 2017: 16 minutos, vitrina rota con un hacha, carretilla; un guardia cómplice; 3 condenados (20 feb 2020); nunca apareció (motor `cine/cine.py`, spec `cine/spec_ejemplo_moneda.json`, carátula `cifra`; ORO CURIOSO; fuentes LBMA, Smithsonian, Artnet, AFP/Courthouse News). ≈ 85 créditos: 13 fotos gpt_image_2_6, 8 clips Kling 4.0 Flash, música y 5 efectos. Siguiente escena: 501.
+- Los reels 497 (QuadrigaCX) y 499 (Bitcoin en Navidad) no se publicaron: quedaron en borrador en Metricool (26 dic).

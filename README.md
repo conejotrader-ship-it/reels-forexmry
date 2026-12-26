@@ -2,7 +2,7 @@
 
 Sistema para producir y programar reels educativos de Instagram (estilo pixel-art 3D con Three.js, voz en español y música/sfx chiptune).
 
-> **Vigente desde el 27 dic 2026:** 1 reel de 30 o 44 s al día (10:00 Bogotá) de oro curioso, con cierre de pregunta. Ver PLAN 2027 al final de `docs/calendario.md`. Plantilla: `styles/gen_pages_cortos.py`. Repetidos: `styles/ya_hecho.py`.
+> **Vigente desde el 27 dic 2026:** 1 reel de 30 o 44 s al día (10:00 Bogotá) de oro curioso, con cierre de pregunta. Ver PLAN 2027 al final de `docs/calendario.md`. Estilo cine: `cine/README.md`. Repetidos: `styles/ya_hecho.py`.
 
 ## Flujo
 1. `./setup.sh` — copia el código a `/home/claude`, instala dependencias y descarga el modelo de voz (Kokoro).
