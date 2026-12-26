@@ -881,7 +881,7 @@ Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_26dic.json` (gen
 - Reels con la cara de Cristian: guiones en el proyecto (`claude/guiones-a-camara.md`).
 
 Cola de temas (ideas SIN verificar; comprobar cada dato con 2 fuentes; ninguno sale en `ya_hecho.py`):
-1. La moneda gigante de oro de 100 kg robada de un museo de Berlín en 2017
+1. La moneda gigante de oro de 100 kg robada de un museo de Berlín en 2017 (HECHO 26 dic, escena 500)
 2. Kingold: lingotes falsos usados como garantía en China, 2020
 3. El oro falso del banco central de Etiopía, 2008
 4. La mina Merkers: el oro nazi hallado en 1945
@@ -905,3 +905,6 @@ Cola de temas (ideas SIN verificar; comprobar cada dato con 2 fuentes; ninguno s
 22. La mina más profunda del mundo (Mponeng)
 23. El tesoro de Hoxne: buscaba un martillo
 24. El oro del Laurentic, 1917
+
+## 26 dic, estilo CINE (escena 500, 43 s, publicado a pedido de Cristian)
+- 26 dic ≈0:05 Moneda de oro de 100 kg robada en Berlín, 27 mar 2017: 16 minutos, vitrina rota con un hacha, carretilla; un guardia cómplice; 3 condenados (20 feb 2020); nunca apareció (motor `cine/cine.py`, spec `cine/spec_ejemplo_moneda.json`, carátula `cifra`; ORO CURIOSO; fuentes LBMA, Smithsonian, Artnet, AFP/Courthouse News). ≈ 85 créditos: 13 fotos gpt_image_2_6, 8 clips Kling 4.0 Flash, música y 5 efectos. Siguiente escena: 501.
