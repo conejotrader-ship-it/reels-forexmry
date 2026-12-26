@@ -867,14 +867,15 @@ Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_25dic.json` (gen
 
 ## 26 dic (escenas 497–499, estilos expediente, CRT, holo; 3 reels de 30 s)
 - 26 dic 9:30 QuadrigaCX: su fundador, Gerald Cotten, murió en India el 9 dic 2018; la plataforma dijo no poder acceder a ≈ US$ 190 M en cripto y otros fondos; en 2020 el regulador de Ontario (OSC) concluyó que operaba como un Ponzi, con ≈ C$ 169 M perdidos antes de su muerte (v427, escena 497, carátula `sello`; PERSONAJES; fuentes NPR, CBC, CoinDesk, Investment Executive)
-- 26 dic 13:00 Salida a bolsa de Facebook, 18 may 2012: ≈ 30 min de retraso, > 30.000 órdenes atascadas más de 2 h por una limitación de diseño de Nasdaq; multa de US$ 10 M el 29 may 2013 (v428, escena 498, carátula `interfaz`; ROBOTS Y EA; fuentes SEC 2013-95, NPR, CBS News)
+- (NO PUBLICADO: repetido del 3 dic, escena 406; quedó en borrador en Metricool) 26 dic 13:00 Salida a bolsa de Facebook, 18 may 2012: ≈ 30 min de retraso, > 30.000 órdenes atascadas más de 2 h por una limitación de diseño de Nasdaq; multa de US$ 10 M el 29 may 2013 (v428, escena 498, carátula `interfaz`; ROBOTS Y EA; fuentes SEC 2013-95, NPR, CBS News)
 - 26 dic 20:00 NOTICIA Bitcoin ≈ US$ 50.000 el 25 dic (09:35 GMT): ≈ +12 % en 7 días, ≈ −45 % en 2026; ETF de EE. UU. +US$ 282 M el 24 dic (Farside); objetivo ≈ US$ 56.000 = opinión (v429, escena 499, carátula `cifra`; fuente única BBN Times, que cita CoinGecko, Farside y BeInCrypto)
 Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_26dic.json` (generado por `styles/mk_content_26dic.py`). Sin clips Kling/Hailuo: saldo Higgsfield 0,86; fotos (2 gpt_image_2_6 y 2 Soul Cinematic gratis) con movimiento Ken Burns. Bre-X se descartó a mitad de producción: ya se hizo el 2 nov (escena 212); buscar repetidos con `grep -i` en este archivo Y en `videos/` antes de escribir el guion. Siguiente escena: 500.
 
 ## PLAN 2027 (decisión de Cristian, 25 dic 2026) — manda sobre las secciones anteriores
 - **Desde el 27 dic 2026: 1 reel al día, 10:00 Bogotá, centrado en ORO CURIOSO.** Prueba de 30 días (hasta el 25 ene 2027); evaluación el 26 ene.
 - **Cierre:** pregunta o "envíaselo" (campo `end` de `gen_pages_cortos.py`, sin `robot` en el spec de `render_anim.py`). La tarjeta del robot va en 1 de cada 4 reels.
-- **Repetidos:** correr `python3 styles/ya_hecho.py "<nombre>" "<lugar>"` antes de escribir el guion (el 25 dic se repitió Bre-X por no hacerlo).
+- **Duración en prueba:** días pares 30 s (3 bloques), impares 44 s (5 bloques). La plantilla calcula los tiempos según los bloques.
+- **Repetidos:** correr `python3 styles/ya_hecho.py "<nombre>" "<lugar>"` antes de escribir el guion (el 25 dic se repitieron Bre-X y Facebook/Nasdaq por no hacerlo).
 - **Miércoles:** segunda versión con otro gancho como TRIAL_REEL a las 18:00.
 - **Base para comparar (8–24 dic, 3 al día):** mediana ≈ 27–40 vistas, salto en 3 s ≈ 56–62 %, comentarios ≈ 0, ≈ 3 seguidores netos al día.
 - Reels con la cara de Cristian: guiones en el proyecto (`claude/guiones-a-camara.md`).

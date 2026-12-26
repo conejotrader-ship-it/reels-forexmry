@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
 """Plantilla corta de 30 s con varios estilos. Uso: python3 gen_pages_cortos.py <content.json> (lista de specs).
 Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano | lingotes | ambar | ajedrez | burbujas | holo | crt | mapa | billete (tono claro) | reloj | expediente (tono claro) | montana | glitch | calor | camara | noticiero (fondo, colores y paneles distintos por video).
-Tiempos: gancho 0-3, bloques 3-10, 10-17, 17-24, lección 24-27, cierre 27-30.
+Duración según el número de "blocks": 3 bloques = 30 s, 5 bloques = 44 s (3 + 7 por bloque + 6). "subs" = bloques + 3.
+En 44 s la lección empieza en 38 y el cierre en 41 (robot t0 41 en el spec de render_anim.py; segs sugeridos [0,6],[13,19],[27,33]).
+Tiempos con 3 bloques: gancho 0-3, bloques 3-10, 10-17, 17-24, lección 24-27, cierre 27-30.
 Cierre (desde el 26 dic 2026): campo "end" = ["LÍNEA 1","LÍNEA 2", ...] (máx. 3) muestra una PREGUNTA para comentar o compartir y
 "act" el botón (por defecto "COMÉNTALO"); sin "end" sale la tarjeta del Robot Trust Gold (máx. 1 de cada 4 reels).
 Con "end" el spec de render_anim.py NO lleva "robot". "lh" cambia el rótulo de la lección (por defecto "PARA TU ROBOT")."""
 import sys, json, os
 def build(c):
-    T = [[0.1,3.0],[3.1,10.0],[10.1,17.0],[17.1,24.0],[24.1,26.9],[27.1,29.9]]
+    n = len(c['blocks']); L = 3 + 7*n; E = L + 3   # L = inicio de la lección, E = inicio del cierre
+    T = [[0.1,3.0]] + [[3.1+7*i if i == 0 else 3+7*i+.1, 10.0+7*i] for i in range(n)] + [[L+.1,L+2.9],[E+.1,E+2.9]]
+    T = [[round(a,2),round(b,2)] for a,b in T]
+    assert len(c['subs']) == n + 3, f"{c['name']}: hacen falta {n+3} subs y hay {len(c['subs'])}"
     subs = [[a,b,s[0],s[1]] for (a,b),s in zip(T, c['subs'])]
-    SPEC = dict(name=c['name'], hook=' '.join(c['hook']), dur=30, cta=27, bpm=c['bpm'], mus='soft', prog=c['prog'],
-                ev=[[0.05,'hit'],[3.0,'wipe'],[4.0,'ding'],[10.0,'wipe'],[11.0,'ding'],[17.0,'wipe'],[18.0,'ding'],[24.0,'wipe'],[27.1,'cta']], subs=subs)
+    SPEC = dict(name=c['name'], hook=' '.join(c['hook']), dur=E+3, cta=E, bpm=c['bpm'], mus='soft', prog=c['prog'],
+                ev=[[0.05,'hit']] + [e for i in range(n) for e in ([3.0+7*i,'wipe'],[4.0+7*i,'ding'])] + [[float(L),'wipe'],[E+.1,'cta']], subs=subs)
     J = lambda o: json.dumps(o, ensure_ascii=False)
     html = """<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
@@ -31,10 +36,10 @@ function blk(i,a){return (t,al)=>{const b=D.blocks[i];ctx.save();ctx.globalAlpha
   Lb(b.sub,540,690,fz(b.sub,46,960),INK,eout(prog(t,a+.4,a+.9)));b.cards.forEach((s,j)=>card(t,a+1.3+j*1.2,800+j*170,140,C[j%3],s,null,fz(s,44,880)));ctx.restore()}}
 function les(t,al){ctx.save();ctx.globalAlpha=al;Lb(D.lh||'PARA TU ROBOT',540,430,60,C[1],1);D.lesson.forEach((s,i)=>Lb(s,540,640+i*160,fz(s,130,940),i?C[0]:INK,1));ctx.restore()}
 let INK='#fff',INKS='rgba(0,0,0,.85)';
-const _cta=ctaCard;ctaCard=(t,st)=>{_cta(t,st);const k=eout(prog(t,27,27.5));if(k>0)T('www.trustgoldmry.com',540,1430,{font:'900 46px Inter',fill:'#fff',a:k,stroke:'rgba(0,0,0,.8)'})};
-if(D.end)ctaCard=(t,st)=>{const k=eout(prog(t,27,27.35));if(k<=0)return;ctx.save();ctx.globalAlpha=k;ST.bg(t);const n=D.end.length,y0=640-(n-1)*85;
+const _cta=ctaCard;ctaCard=(t,st)=>{_cta(t,st);const k=eout(prog(t,SPEC.cta,SPEC.cta+.5));if(k>0)T('www.trustgoldmry.com',540,1430,{font:'900 46px Inter',fill:'#fff',a:k,stroke:'rgba(0,0,0,.8)'})};
+if(D.end)ctaCard=(t,st)=>{const k=eout(prog(t,SPEC.cta,SPEC.cta+.35));if(k<=0)return;ctx.save();ctx.globalAlpha=k;ST.bg(t);const n=D.end.length,y0=640-(n-1)*85;
   D.end.forEach((s,i)=>T(s,540,y0+i*170,{font:`900 ${fz(s,150,960)}px Inter`,fill:i==n-1?C[0]:INK,stroke:INKS,lw:16}));
-  const p=1+.03*Math.sin((t-27)*7),b=D.act||'COMÉNTALO';ctx.save();ctx.translate(540,1080);ctx.scale(p,p);ctx.fillStyle=C[0];RR(-330,-70,660,140,70);ctx.fill();T(b,0,20,{font:`900 ${fz(b,62,580)}px Inter`,fill:INK=='#fff'?'#070b16':'#fff'});ctx.restore();
+  const p=1+.03*Math.sin((t-SPEC.cta)*7),b=D.act||'COMÉNTALO';ctx.save();ctx.translate(540,1080);ctx.scale(p,p);ctx.fillStyle=C[0];RR(-330,-70,660,140,70);ctx.fill();T(b,0,20,{font:`900 ${fz(b,62,580)}px Inter`,fill:INK=='#fff'?'#070b16':'#fff'});ctx.restore();
   T('Sigue a @forexmry',540,1290,{font:'900 58px Inter',fill:INK,stroke:INKS,lw:10});ctx.restore()};
 const STYLE=__STYLE__;
 function halftone(t,col,step,off){ctx.fillStyle=col;for(let y=-step;y<H+step;y+=step)for(let x=-step;x<W+step;x+=step){const r=3+7*Math.abs(Math.sin((x+y)/340+off));ctx.beginPath();ctx.arc(x+(t*30)%step,y+((x/step)%2)*step/2,r,0,7);ctx.fill()}}
@@ -111,7 +116,7 @@ if(STYLE=='noticiero'){C.splice(0,4,'#ffd45c','#8fd8ff','#ff4d4d','#ffffff');ST.
   ST.panel=(x,y,w,h,col)=>{ctx.save();ctx.fillStyle='rgba(6,12,30,.95)';ctx.fillRect(x,y,w,h);ctx.fillStyle='#c9141e';ctx.fillRect(x,y,22,h);ctx.fillStyle=col;ctx.fillRect(x+22,y+h-9,w-22,9);ctx.restore()}}
 if(ST.cardTxt){const _card=card;card=(t,a,y,h,col,l1,l2,sz)=>{const o=ST.txt;ST.txt=ST.cardTxt;_card(t,a,y,h,col,l1,l2,sz);ST.txt=o}}
 function cover(){ST.bg(3)}
-function draw(t){ST.bg(t);for(const [a,b,fn] of [[0,3.1,h0],[3.1,10.05,blk(0,3.2)],[10.05,17.05,blk(1,10.15)],[17.05,24.05,blk(2,17.15)],[24.05,27.4,les]]){let al=fade(t,a,b);if(a==0&&t<.3)al=1;if(al>0)fn(t,al)}}
+function draw(t){ST.bg(t);for(const [a,b,fn] of [[0,3.1,h0],...D.blocks.map((_,i)=>[i?3.05+7*i:3.1,10.05+7*i,blk(i,i?3.15+7*i:3.2)]),[SPEC.cta-2.95,SPEC.cta+.4,les]]){let al=fade(t,a,b);if(a==0&&t<.3)al=1;if(al>0)fn(t,al)}}
 </script></body></html>"""
     html = html.replace('__SPEC__', J(SPEC)).replace('__ACC__', c.get('acc','#ffc83d')).replace('__STYLE__', J(c.get('style','base'))).replace('__DATA__', J({k:c[k] for k in ('hook','blocks','lesson','end','act','lh') if k in c}))
     open(c['page'] + '.html', 'w').write(html); print('ok', c['page'])
