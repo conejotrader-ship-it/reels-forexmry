@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Plantilla corta de 30 s con varios estilos. Uso: python3 gen_pages_cortos.py <content.json> (lista de specs).
 Campo "style": base | comic | tiza | neon | teletipo | periodico (tono claro) | plano | lingotes | ambar | ajedrez | burbujas | holo | crt | mapa | billete (tono claro) | reloj | expediente (tono claro) | montana | glitch | calor | camara | noticiero (fondo, colores y paneles distintos por video).
-Tiempos: gancho 0-3, bloques 3-10, 10-17, 17-24, lección 24-27, tarjeta del robot 27-30."""
+Tiempos: gancho 0-3, bloques 3-10, 10-17, 17-24, lección 24-27, cierre 27-30.
+Cierre (desde el 26 dic 2026): campo "end" = ["LÍNEA 1","LÍNEA 2", ...] (máx. 3) muestra una PREGUNTA para comentar o compartir y
+"act" el botón (por defecto "COMÉNTALO"); sin "end" sale la tarjeta del Robot Trust Gold (máx. 1 de cada 4 reels).
+Con "end" el spec de render_anim.py NO lleva "robot". "lh" cambia el rótulo de la lección (por defecto "PARA TU ROBOT")."""
 import sys, json, os
 def build(c):
     T = [[0.1,3.0],[3.1,10.0],[10.1,17.0],[17.1,24.0],[24.1,26.9],[27.1,29.9]]
@@ -26,9 +29,13 @@ function h0(t,al){ctx.save();ctx.globalAlpha=al;const k=1+.04*eout(prog(t,0,3));
   D.hook.forEach((s,i)=>T(s,0,-200+i*200,{font:`900 ${fz(s,170,960)}px Inter`,fill:i==1?C[0]:INK,stroke:INKS,lw:16}));ctx.restore()}
 function blk(i,a){return (t,al)=>{const b=D.blocks[i];ctx.save();ctx.globalAlpha=al;Lb(b.h,540,230,fz(b.h,60,940),C[1],1);bigNum(t,a,540,500,b.big,fz(b.big,260,940),C[0]);
   Lb(b.sub,540,690,fz(b.sub,46,960),INK,eout(prog(t,a+.4,a+.9)));b.cards.forEach((s,j)=>card(t,a+1.3+j*1.2,800+j*170,140,C[j%3],s,null,fz(s,44,880)));ctx.restore()}}
-function les(t,al){ctx.save();ctx.globalAlpha=al;Lb('PARA TU ROBOT',540,430,60,C[1],1);D.lesson.forEach((s,i)=>Lb(s,540,640+i*160,fz(s,130,940),i?C[0]:INK,1));ctx.restore()}
+function les(t,al){ctx.save();ctx.globalAlpha=al;Lb(D.lh||'PARA TU ROBOT',540,430,60,C[1],1);D.lesson.forEach((s,i)=>Lb(s,540,640+i*160,fz(s,130,940),i?C[0]:INK,1));ctx.restore()}
 let INK='#fff',INKS='rgba(0,0,0,.85)';
 const _cta=ctaCard;ctaCard=(t,st)=>{_cta(t,st);const k=eout(prog(t,27,27.5));if(k>0)T('www.trustgoldmry.com',540,1430,{font:'900 46px Inter',fill:'#fff',a:k,stroke:'rgba(0,0,0,.8)'})};
+if(D.end)ctaCard=(t,st)=>{const k=eout(prog(t,27,27.35));if(k<=0)return;ctx.save();ctx.globalAlpha=k;ST.bg(t);const n=D.end.length,y0=640-(n-1)*85;
+  D.end.forEach((s,i)=>T(s,540,y0+i*170,{font:`900 ${fz(s,150,960)}px Inter`,fill:i==n-1?C[0]:INK,stroke:INKS,lw:16}));
+  const p=1+.03*Math.sin((t-27)*7),b=D.act||'COMÉNTALO';ctx.save();ctx.translate(540,1080);ctx.scale(p,p);ctx.fillStyle=C[0];RR(-330,-70,660,140,70);ctx.fill();T(b,0,20,{font:`900 ${fz(b,62,580)}px Inter`,fill:INK=='#fff'?'#070b16':'#fff'});ctx.restore();
+  T('Sigue a @forexmry',540,1290,{font:'900 58px Inter',fill:INK,stroke:INKS,lw:10});ctx.restore()};
 const STYLE=__STYLE__;
 function halftone(t,col,step,off){ctx.fillStyle=col;for(let y=-step;y<H+step;y+=step)for(let x=-step;x<W+step;x+=step){const r=3+7*Math.abs(Math.sin((x+y)/340+off));ctx.beginPath();ctx.arc(x+(t*30)%step,y+((x/step)%2)*step/2,r,0,7);ctx.fill()}}
 if(STYLE=='comic'){C.splice(0,4,'#ffe11f','#4fe3ff','#ff4d6d','#ffffff');ST.c=C;
@@ -106,7 +113,7 @@ if(ST.cardTxt){const _card=card;card=(t,a,y,h,col,l1,l2,sz)=>{const o=ST.txt;ST.
 function cover(){ST.bg(3)}
 function draw(t){ST.bg(t);for(const [a,b,fn] of [[0,3.1,h0],[3.1,10.05,blk(0,3.2)],[10.05,17.05,blk(1,10.15)],[17.05,24.05,blk(2,17.15)],[24.05,27.4,les]]){let al=fade(t,a,b);if(a==0&&t<.3)al=1;if(al>0)fn(t,al)}}
 </script></body></html>"""
-    html = html.replace('__SPEC__', J(SPEC)).replace('__ACC__', c.get('acc','#ffc83d')).replace('__STYLE__', J(c.get('style','base'))).replace('__DATA__', J({k:c[k] for k in ('hook','blocks','lesson')}))
+    html = html.replace('__SPEC__', J(SPEC)).replace('__ACC__', c.get('acc','#ffc83d')).replace('__STYLE__', J(c.get('style','base'))).replace('__DATA__', J({k:c[k] for k in ('hook','blocks','lesson','end','act','lh') if k in c}))
     open(c['page'] + '.html', 'w').write(html); print('ok', c['page'])
 
 for c in json.load(open(sys.argv[1], encoding='utf-8')): build(c)

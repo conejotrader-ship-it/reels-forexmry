@@ -870,3 +870,37 @@ Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_25dic.json` (gen
 - 26 dic 13:00 Salida a bolsa de Facebook, 18 may 2012: ≈ 30 min de retraso, > 30.000 órdenes atascadas más de 2 h por una limitación de diseño de Nasdaq; multa de US$ 10 M el 29 may 2013 (v428, escena 498, carátula `interfaz`; ROBOTS Y EA; fuentes SEC 2013-95, NPR, CBS News)
 - 26 dic 20:00 NOTICIA Bitcoin ≈ US$ 50.000 el 25 dic (09:35 GMT): ≈ +12 % en 7 días, ≈ −45 % en 2026; ETF de EE. UU. +US$ 282 M el 24 dic (Farside); objetivo ≈ US$ 56.000 = opinión (v429, escena 499, carátula `cifra`; fuente única BBN Times, que cita CoinGecko, Farside y BeInCrypto)
 Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_26dic.json` (generado por `styles/mk_content_26dic.py`). Sin clips Kling/Hailuo: saldo Higgsfield 0,86; fotos (2 gpt_image_2_6 y 2 Soul Cinematic gratis) con movimiento Ken Burns. Bre-X se descartó a mitad de producción: ya se hizo el 2 nov (escena 212); buscar repetidos con `grep -i` en este archivo Y en `videos/` antes de escribir el guion. Siguiente escena: 500.
+
+## PLAN 2027 (decisión de Cristian, 25 dic 2026) — manda sobre las secciones anteriores
+- **Desde el 27 dic 2026: 1 reel al día, 10:00 Bogotá, centrado en ORO CURIOSO.** Prueba de 30 días (hasta el 25 ene 2027); evaluación el 26 ene.
+- **Cierre:** pregunta o "envíaselo" (campo `end` de `gen_pages_cortos.py`, sin `robot` en el spec de `render_anim.py`). La tarjeta del robot va en 1 de cada 4 reels.
+- **Repetidos:** correr `python3 styles/ya_hecho.py "<nombre>" "<lugar>"` antes de escribir el guion (el 25 dic se repitió Bre-X por no hacerlo).
+- **Miércoles:** segunda versión con otro gancho como TRIAL_REEL a las 18:00.
+- **Base para comparar (8–24 dic, 3 al día):** mediana ≈ 27–40 vistas, salto en 3 s ≈ 56–62 %, comentarios ≈ 0, ≈ 3 seguidores netos al día.
+- Reels con la cara de Cristian: guiones en el proyecto (`claude/guiones-a-camara.md`).
+
+Cola de temas (ideas SIN verificar; comprobar cada dato con 2 fuentes; ninguno sale en `ya_hecho.py`):
+1. La moneda gigante de oro de 100 kg robada de un museo de Berlín en 2017
+2. Kingold: lingotes falsos usados como garantía en China, 2020
+3. El oro falso del banco central de Etiopía, 2008
+4. La mina Merkers: el oro nazi hallado en 1945
+5. El tren nazi del oro que nadie encontró (Polonia, 2015)
+6. El oro del HMS Edinburgh, rescatado del fondo del mar en 1981
+7. El galeón Atocha: 16 años buscándolo
+8. Saddle Ridge: pasear al perro y hallar latas con monedas de oro
+9. El tesoro de Forrest Fenn: un poema como mapa
+10. El tesoro de Staffordshire: un detector de metales en un campo
+11. El rescate de Atahualpa: un cuarto lleno de oro
+12. Guatavita y la leyenda de El Dorado
+13. Serra Pelada: la mina a mano de Brasil
+14. El oro de los tontos (pirita) y cómo distinguirlo
+15. Bacterias que "fabrican" pepitas de oro
+16. La moneda de 1 tonelada de la Perth Mint
+17. Operation Fish: el oro británico cruza el Atlántico en guerra
+18. El oro de Moscú, 1936
+19. El ataúd de oro de Tutankamón
+20. Creso y las primeras monedas de oro
+21. El robo de oro en el aeropuerto de Guarulhos, 2019
+22. La mina más profunda del mundo (Mponeng)
+23. El tesoro de Hoxne: buscaba un martillo
+24. El oro del Laurentic, 1917
