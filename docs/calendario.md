@@ -910,3 +910,7 @@ Cola de temas (ideas SIN verificar; comprobar cada dato con 2 fuentes; ninguno s
 ## 26 dic, estilo CINE (escena 500, 43 s, publicado a pedido de Cristian)
 - 26 dic ≈0:05 Moneda de oro de 100 kg robada en Berlín, 27 mar 2017: 16 minutos, vitrina rota con un hacha, carretilla; un guardia cómplice; 3 condenados (20 feb 2020); nunca apareció (motor `cine/cine.py`, spec `cine/spec_ejemplo_moneda.json`, carátula `cifra`; ORO CURIOSO; fuentes LBMA, Smithsonian, Artnet, AFP/Courthouse News). ≈ 85 créditos: 13 fotos gpt_image_2_6, 8 clips Kling 4.0 Flash, música y 5 efectos. Siguiente escena: 501.
 - Los reels 497 (QuadrigaCX) y 499 (Bitcoin en Navidad) no se publicaron: quedaron en borrador en Metricool (26 dic).
+
+## 27 dic, estilo CINE (escena 501, 42 s, día impar)
+- 27 dic 10:00 Saddle Ridge Hoard (California): una pareja anónima paseaba al perro y vio una lata oxidada asomando del suelo; 8 latas con ≈ 1.400 monedas de oro (NPR y PBS dicen 1.427; NatGeo y PopSci 1.411: se usó "casi mil cuatrocientas"); valor nominal ≈ US$ 28.000 y ≈ US$ 10 M hoy (según Kagin's/NatGeo); nadie sabe quién las enterró (hipótesis = especulación) (escena 501, carátula `objeto`; ORO CURIOSO; fuentes NPR, PBS, National Geographic, Popular Science; cierre con pregunta, sin robot). Motor `cine/cine.py`, spec `cine/spec_501.json`. Fotos 12 gpt_image_2_6 (la protagonista en 2k high, 11 en medium) y 4 clips Kling 4.0 Flash 720p; saldo 3.915,57 al empezar. Nota: el glifo "≈" no existe en la fuente del motor ("NO GLYPH"); no usarlo en `big`.
+- Siguiente escena: 502.
