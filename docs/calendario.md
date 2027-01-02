@@ -881,31 +881,39 @@ Plantilla `styles/gen_pages_cortos.py` + `styles/content_cortos_26dic.json` (gen
 - **Base para comparar (8–24 dic, 3 al día):** mediana ≈ 27–40 vistas, salto en 3 s ≈ 56–62 %, comentarios ≈ 0, ≈ 3 seguidores netos al día.
 - Reels con la cara de Cristian: guiones en el proyecto (`claude/guiones-a-camara.md`).
 
-Cola de temas (ideas SIN verificar; comprobar cada dato con 2 fuentes; ninguno sale en `ya_hecho.py`):
-1. La moneda gigante de oro de 100 kg robada de un museo de Berlín en 2017 (HECHO 26 dic, escena 500)
-2. Kingold: lingotes falsos usados como garantía en China, 2020
-3. El oro falso del banco central de Etiopía, 2008
-4. La mina Merkers: el oro nazi hallado en 1945
-5. El tren nazi del oro que nadie encontró (Polonia, 2015)
-6. El oro del HMS Edinburgh, rescatado del fondo del mar en 1981
-7. El galeón Atocha: 16 años buscándolo
-8. Saddle Ridge: pasear al perro y hallar latas con monedas de oro
-9. El tesoro de Forrest Fenn: un poema como mapa
-10. El tesoro de Staffordshire: un detector de metales en un campo
-11. El rescate de Atahualpa: un cuarto lleno de oro
-12. Guatavita y la leyenda de El Dorado
-13. Serra Pelada: la mina a mano de Brasil
-14. El oro de los tontos (pirita) y cómo distinguirlo
-15. Bacterias que "fabrican" pepitas de oro
-16. La moneda de 1 tonelada de la Perth Mint
-17. Operation Fish: el oro británico cruza el Atlántico en guerra
-18. El oro de Moscú, 1936
-19. El ataúd de oro de Tutankamón
-20. Creso y las primeras monedas de oro
-21. El robo de oro en el aeropuerto de Guarulhos, 2019
-22. La mina más profunda del mundo (Mponeng)
-23. El tesoro de Hoxne: buscaba un martillo
-24. El oro del Laurentic, 1917
+Cola de temas (REORDENADA el 2 ene 2027 a pedido de Cristian; ideas SIN verificar: comprobar cada dato con 2 fuentes y correr `ya_hecho.py`):
+
+**PRUEBA "UN OBJETO DE ORO" (3–7 ene): hacer estos 5 en este orden, sin sustituirlos salvo que no se puedan verificar o ya exista el reel (entonces, pasar al siguiente de la lista de reserva).**
+Motivo: los reels con más vistas muestran desde el inicio UN objeto de oro increíble (moneda de 100 kg: 1.531; moneda de 1 tonelada: 1.397; barra con tungsteno: 1.356) y el salto en 3 s fue de 34–38 %. Los de tesoros enterrados o hundidos quedaron en 30–53 vistas, con salto de 60–73 % (excepción: Staffordshire, 228 y 43 %). Son pocos datos: es una hipótesis.
+Regla del gancho: el objeto entero, grande y solo, en t=0, con su peso o su rareza en la primera frase; la historia y el lugar vienen después. El objeto también va en la carátula. Diseño inventado, sin copiar el real.
+1. 3 ene: el lingote de oro más grande del mundo, ≈ 300 kg, Dubái, 2024 (récord Guinness; NO es el de 250 kg de Toi, Japón, ya hecho: no repetir aquel guion)
+2. 4 ene: Kingold, los lingotes de oro que por dentro eran cobre, usados como garantía en China, 2020 (gancho = el lingote cortado, no el banco)
+3. 5 ene: la pepita "Hand of Faith", ≈ 27 kg, hallada con un detector de metales en Australia en 1980 y exhibida en un casino de Las Vegas
+4. 6 ene (miércoles, con versión B): el salero de oro del Renacimiento (Cellini) robado en Viena en 2003 y hallado en 2006 enterrado en un bosque
+5. 7 ene: la pepita Canaã, ≈ 60 kg, Serra Pelada, Brasil, 1983 (las fuentes difieren en cuánto oro puro tiene)
+
+Al terminar: comparar los 5 con 501–505 y 507 (vistas, salto en 3 s, tiempo medio), cada uno con al menos 24 h publicado. Si la mediana pasa de 200, seguir con objetos; si no, descartar la hipótesis.
+
+Reserva con objeto claro (usar después, en este orden):
+6. El oro falso del banco central de Etiopía, 2008 (lingotes de acero dorado)
+7. El oro de los tontos (pirita) y cómo distinguirlo
+8. Creso y las primeras monedas de oro
+9. El rescate de Atahualpa: un cuarto lleno de oro
+10. Guatavita y la leyenda de El Dorado
+
+Resto (tesoros, lugares y traslados; buscarles un objeto para el gancho antes de usarlos):
+11. El robo de oro en el aeropuerto de Guarulhos, 2019
+12. El galeón Atocha: 16 años buscándolo
+13. El oro del Laurentic, 1917
+14. El tesoro de Forrest Fenn: un poema como mapa
+15. Operation Fish: el oro británico cruza el Atlántico en guerra
+16. Serra Pelada: la mina a mano de Brasil (no cerca del reel de la pepita Canaã)
+17. Bacterias que "fabrican" pepitas de oro
+18. La mina más profunda del mundo (Mponeng)
+19. El tren nazi del oro que nadie encontró (Polonia, 2015)
+20. El oro de Moscú, 1936
+
+Hechos de la cola anterior: moneda de 100 kg (500), Saddle Ridge (501), HMS Edinburgh (502), Hoxne (503), Merkers (504), Staffordshire (505), Perth Mint (506), Tutankamón (507).
 
 ## 26 dic, estilo CINE (escena 500, 43 s, publicado a pedido de Cristian)
 - 26 dic ≈0:05 Moneda de oro de 100 kg robada en Berlín, 27 mar 2017: 16 minutos, vitrina rota con un hacha, carretilla; un guardia cómplice; 3 condenados (20 feb 2020); nunca apareció (motor `cine/cine.py`, spec `cine/spec_ejemplo_moneda.json`, carátula `cifra`; ORO CURIOSO; fuentes LBMA, Smithsonian, Artnet, AFP/Courthouse News). ≈ 85 créditos: 13 fotos gpt_image_2_6, 8 clips Kling 4.0 Flash, música y 5 efectos. Siguiente escena: 501.
